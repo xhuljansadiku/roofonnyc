@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // WordPress i shërbente të gjitha URL-të me trailing slash — e ruajmë identike për SEO
+  trailingSlash: true,
 };
 
 export default nextConfig;

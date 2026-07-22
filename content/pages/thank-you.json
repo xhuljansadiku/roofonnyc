@@ -1,0 +1,19 @@
+{
+  "url": "/thank-you/",
+  "id": 1985,
+  "title": "Thank You!",
+  "date": "2026-02-23 18:06:15",
+  "modified": "2026-02-23 19:20:48",
+  "elementor": [
+    {
+      "widget": "heading",
+      "text": "Thank You!",
+      "tag": "h2"
+    },
+    {
+      "widget": "icon-box",
+      "title": "Thank You for Connecting With Us",
+      "description": "Your form has been successfully submitted. Our team is reviewing your information and will respond shortly. We appreciate your interest."
+    }
+  ]
+}

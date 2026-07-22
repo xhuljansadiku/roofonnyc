@@ -1,0 +1,502 @@
+{
+  "url": "/home/",
+  "id": 35,
+  "title": "Home",
+  "date": "2025-10-03 14:47:18",
+  "modified": "2026-06-23 10:52:42",
+  "elementor": [
+    {
+      "widget": "heading",
+      "text": "Roof On",
+      "tag": "h2"
+    },
+    {
+      "widget": "heading",
+      "text": "Roof ON - NYC Roofing & Construction Experts Brooklyn NYC",
+      "tag": "h2"
+    },
+    {
+      "widget": "heading",
+      "text": "Best Quality Roofing Services at Affordable Prices",
+      "tag": "h4"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Free Inspection - Free Maintenance - 25+ Years Warranty - Licensed &amp; Insured</p>"
+    },
+    {
+      "widget": "button",
+      "text": "Call & Text (929) 720-4223",
+      "link": "tel:(929) 720-4223"
+    },
+    {
+      "widget": "html",
+      "html": "<iframe\r\n    src=\"https://api.leadconnectorhq.com/widget/form/tPiWvLZuucyZkRf6jX9M\"\r\n    style=\"width:100%;height:100%;border:none;border-radius:0px\"\r\n    id=\"inline-tPiWvLZuucyZkRf6jX9M\" \r\n    data-layout=\"{'id':'INLINE'}\"\r\n    data-trigger-type=\"alwaysShow\"\r\n    data-trigger-value=\"\"\r\n    data-activation-type=\"alwaysActivated\"\r\n    data-activation-value=\"\"\r\n    data-deactivation-type=\"neverDeactivate\"\r\n    data-deactivation-value=\"\"\r\n    data-form-name=\"Roof ON NYC Quote Form\"\r\n    data-height=\"1056\"\r\n    data-layout-iframe-id=\"inline-tPiWvLZuucyZkRf6jX9M\"\r\n    data-form-id=\"tPiWvLZuucyZkRf6jX9M\"\r\n    title=\"Roof ON NYC Quote Form\"\r\n        >\r\n</iframe>\r\n<script src=\"https://link.msgsndr.com/js/form_embed.js\"></script>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38389.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "ABOUT COMPANY",
+      "tag": "h3"
+    },
+    {
+      "widget": "heading",
+      "text": "Roof Repair, Replacement Services in Brooklyn, NYC",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>If you live in Brooklyn, you know how the weather here can put your roof to the test. From freezing winter snow and icy winds off the Atlantic to summer heat waves and heavy rainstorms that seem to come out of nowhere, your roof takes the hit first. Over time, even the strongest roofs begin to show signs of wear. That’s where Roof ON – NYC Roofing &amp; Construction Experts steps in.</p><p>We’ve proudly helped hundreds of homeowners with reliable, weather-resistant, and energy-efficient roofing solutions in Brooklyn, NY. Our certified contractors provide thorough roof inspections, pinpoint issues before they escalate, and use premium-grade materials.</p>"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now",
+      "link": "tel:(929) 720-4223"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Mask-group-1.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "2.5k",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "Projects Competed Successfully"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/image-38.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "84",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Professional Workers in Company</p>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Mask-group-.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "12+",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Customers Benefit Every Day</p>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Mask-group.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "05",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Received Awards &amp; Certifications</p>"
+    },
+    {
+      "widget": "heading",
+      "text": "Our Services",
+      "tag": "h4"
+    },
+    {
+      "widget": "heading",
+      "text": "We Keep<br>Brooklyn Homes Strong, Safe & Stylish",
+      "tag": "h2"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38394.jpg",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "All types of Roofing",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Every roof in Brooklyn, NYC &amp; its neighbourhood tells a different story, and we’ve worked on them all. Whether it’s a classic brownstone or a modern home, we install and repair roofs built to last through tough city weather. Our certified and experienced  roofers focus on doing the job right the first time so your home stays protected for many years.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Learn More",
+      "link": "tel:(929) 720-4223"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Rectangle-402-1.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Maintenance & Repair",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Even the smallest roof issue can blow up into a massive one if not solved. We offer professional roof repair and maintenance services to detect issues before they lead to significant problems and get them repaired immediately. From sealing tiny leaks to replacing blown-out sections, we ensure your roof is strong, secure, and reliable throughout the year.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Learn More",
+      "link": "https://roofonnyc.com/services/roof-inspections-maintenance/"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38397.jpg",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Terrace Roofing",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Brooklyn NYC terraces are a joy—until water starts seeping in. We help homeowners keep their rooftop spaces dry, safe, and stylish with proper terrace roofing that actually works. Our team of  roofing contractors ensures your terrace drains well, seals tight, and looks clean so you can relax up there without worrying about leaks.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Learn More",
+      "link": "tel:(929) 720-4223"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38395.jpg",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Foundation Waterproofing Services",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Heavy rain and humidity can slowly eat away at your roof. Our waterproofing service creates a tight, protective layer that keeps water out for good. It’s a simple step that makes a big difference—preventing leaks, mold, and damage while helping your roof handle whatever Brooklyn’s weather brings.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Learn More",
+      "link": "https://roofonnyc.com/services/waterproofing-services/"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Rectangle-402-1-1.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Skylight & Hatches",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Skylights add light and life to a home, but only when they’re properly installed. We fit and seal skylights and roof hatches that stay watertight through every season. You get brighter rooms, better airflow, and peace of mind knowing that bad weather won’t ruin your ceiling or comfort. Call us to know more about it.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Learn More",
+      "link": "https://roofonnyc.com/services/new-skylight-hatch-installation/"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38396.jpg",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Gutters & Metals",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Well-fitted gutters and metalwork are most important for healthy roofs. We fit, repair, and patch gutters, downspouts, and flashing to ensure water drains freely and prevents structural damage. Our professionals focus on accurate fitting and long-lasting work, and your house is leak-free and protected from foundation issues.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Learn More",
+      "link": "https://roofonnyc.com/services/gutters-metals-installation/"
+    },
+    {
+      "widget": "heading",
+      "text": "Six Reasons",
+      "tag": "h4"
+    },
+    {
+      "widget": "heading",
+      "text": "For People Choosing <br>NYC Roofing & Waterproofing Experts",
+      "tag": "h2"
+    },
+    {
+      "widget": "flip-box"
+    },
+    {
+      "widget": "flip-box"
+    },
+    {
+      "widget": "flip-box"
+    },
+    {
+      "widget": "flip-box"
+    },
+    {
+      "widget": "flip-box"
+    },
+    {
+      "widget": "flip-box"
+    },
+    {
+      "widget": "heading",
+      "text": "Licensed, Insured & Certified Roofers",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>When you hire Roof ON – NYC Roofing &amp; Construction Experts, you’re trusting a team of real roofers who’ve spent years working on homes just like yours. Each and every one of our crew members is licensed, insured, and trained to do roofing the correct way — safely, efficiently, and with care for your property. Our team follows clean, careful work practices from start to finish — covering surrounding areas, daily removal of debris, and keeping you informed on what's being done at each phase. Each of our roofers is equipped with training to detect early damage warning signs, apply correct installation techniques, and provide work that truly holds up over time.</p>"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now",
+      "link": "tel:(929) 720-4223"
+    },
+    {
+      "widget": "heading",
+      "text": "Latest Projects",
+      "tag": "h4"
+    },
+    {
+      "widget": "heading",
+      "text": "Inspiration <br>On Your Next Project",
+      "tag": "h2"
+    },
+    {
+      "widget": "gallery"
+    },
+    {
+      "widget": "heading",
+      "text": "How it’s Work",
+      "tag": "h4"
+    },
+    {
+      "widget": "heading",
+      "text": "Standard Working Process",
+      "tag": "h2"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38390.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Safety",
+      "tag": "h2"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>We create a secure environment where everyone prioritizes their well-being and goes home safe.</p>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38391.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Quality",
+      "tag": "h2"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>We build with meticulous craftsmanship, ensuring projects stand the test of time.</p>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38392.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Teamwork",
+      "tag": "h2"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>We earn trust through honesty and ethical conduct in every interaction.</p>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38393.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Sustainability",
+      "tag": "h2"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>We minimize our construction footprint and embrace eco-friendly practices for a greener future.</p>"
+    },
+    {
+      "widget": "heading",
+      "text": "testimonials",
+      "tag": "h4"
+    },
+    {
+      "widget": "heading",
+      "text": "Impressive <br>Words from Customers",
+      "tag": "h2"
+    },
+    {
+      "widget": "shortcode",
+      "shortcode": "[trustindex no-registration=google]"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Rectangle-432.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Skylight & Hatches",
+      "tag": "h4"
+    },
+    {
+      "widget": "heading",
+      "text": "Economical Roof Collections",
+      "tag": "h2"
+    },
+    {
+      "widget": "form"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/house-1-1.webp",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "NEWS & UPDATES",
+      "tag": "h4"
+    },
+    {
+      "widget": "heading",
+      "text": "Latest News & Updates",
+      "tag": "h2"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now ",
+      "link": "tel: (929) 720-4223"
+    },
+    {
+      "widget": "loop-grid",
+      "text": "Load More"
+    },
+    {
+      "widget": "nested-accordion",
+      "items": [
+        {
+          "title": "How often should I check my Brooklyn roof?"
+        },
+        {
+          "title": "What roofing material bests suits NYC weather?"
+        },
+        {
+          "title": "How long does a typical roof replacement last?"
+        },
+        {
+          "title": "Are your roofing contractors licensed and insured?"
+        },
+        {
+          "title": "Do you provide emergency roof repair services in Brooklyn?"
+        }
+      ]
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>You should have your Brooklyn roof inspected twice a year—once prior to winter and again prior to summer. Brooklyn's weather fluctuations can lead to underlying damage, and regular inspections catch minor issues before they become expensive roof repairs or replacements.</p>"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>For flat roofs, rubberized or membrane systems are best. For pitched roofs, tiles or shingles that are weather-resistant are best. The most important thing is to select materials that can withstand Brooklyn's blend of rain, heat, and snow without warping, leaking, or cracking.</p>"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Typically, most Brooklyn roof replacements on residential homes take one to three days, contingent on size, accessibility, and material. All our contractors map out every step with care to make sure there is minimal disruption and a clean, timely completion you can count on.</p>"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Yes, all our roofers are fully licensed, insured, and trained to meet NYC's rigorous building code. That means your project is done safely, professionally, and with total accountability from start to finish.</p>"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Absolutely. We know roof problems don’t wait for business hours, especially after storms or heavy rainfall. Our emergency roof repair team in Brooklyn is available 24/7 to stop leaks, secure damaged areas, and protect your home immediately.</p>"
+    },
+    {
+      "widget": "google_maps",
+      "address": "530 83rd St, Brooklyn, NY 11209, United States"
+    }
+  ]
+}

@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# materiale burimore të migrimit WordPress (backup + imazhe, ~700MB — jo në git)
+/wp-material
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

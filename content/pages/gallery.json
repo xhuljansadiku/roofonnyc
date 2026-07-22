@@ -1,0 +1,32 @@
+{
+  "url": "/gallery/",
+  "id": 42,
+  "title": "Gallery",
+  "date": "2025-10-03 14:48:11",
+  "modified": "2026-03-19 12:43:41",
+  "elementor": [
+    {
+      "widget": "heading",
+      "text": "Gallery",
+      "tag": "h1"
+    },
+    {
+      "widget": "button",
+      "text": "Call & Text (929) 720-4223",
+      "link": "tel: (929) 720-4223"
+    },
+    {
+      "widget": "heading",
+      "text": "Latest Projects",
+      "tag": "h4"
+    },
+    {
+      "widget": "heading",
+      "text": "Inspiration <br>On Your Next Project",
+      "tag": "h2"
+    },
+    {
+      "widget": "gallery"
+    }
+  ]
+}

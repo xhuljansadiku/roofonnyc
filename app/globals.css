@@ -1,26 +1,298 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f7f5f2;
+  --foreground: #191614;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-manrope);
+  --font-display: var(--font-anton);
+
+  /* Brandi Roof On — nxjerrë me pixel-sampling nga vetë logo */
+  --color-brand-50: #fbeceb;
+  --color-brand-100: #f6d2d0;
+  --color-brand-200: #eca8a4;
+  --color-brand-400: #d2564e;
+  --color-brand-500: #c13530;
+  --color-brand-600: #aa1018;
+  --color-brand-700: #870d14;
+  --color-brand-800: #690b0c;
+  --color-brand-900: #450706;
+
+  /* Ember — pika më e ndritshme e gradientit të "R"-së në logo; vetëm theks/hover */
+  --color-ember: #e8383a;
+  --color-ember-hi: #ff5a52;
+
+  /* Amber — theks urgjence (24/7, sticky CTA), i ndarë qëllimisht nga e kuqja e brandit */
+  --color-amber: #f26522;
+  --color-amber-hi: #ff8142;
+  --color-amber-ink: #3a1b04;
+
+  /* Neutralet */
+  --color-ink: #0a0908;
+  --color-ink-soft: #141210;
+  --color-paper: #f7f5f2;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Hapësirë poshtë për shiritin fiks mobile (StickyMobileBar) — vetëm nën sm */
+@media (max-width: 639px) {
+  body {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom));
+  }
+}
+
+::selection {
+  background: #c11414;
+  color: #fff;
+}
+
+/* ============ TIPOGRAFIA DISPLAY (Anton — billboard industrial) ============ */
+.display {
+  font-family: var(--font-anton), Impact, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  line-height: 0.96;
+}
+
+/* Tekst me outline — për fjalë theksi gjigante */
+.text-outline {
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.22);
+  color: transparent;
+}
+.text-outline-red {
+  -webkit-text-stroke: 2px #c11414;
+  color: transparent;
+}
+
+/* ============ TEKSTURA ============ */
+/* Grain filmi */
+.grain {
+  position: relative;
+  isolation: isolate;
+}
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0.5;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+}
+
+/* Rrjetë teknike */
+.bg-blueprint {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 52px 52px;
+}
+
+/* ============ PRERJET DIAGONALE (pjerrësia e çatisë) ============ */
+.cut-bottom {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - clamp(28px, 4vw, 64px)), 0 100%);
+}
+.cut-top {
+  clip-path: polygon(0 clamp(28px, 4vw, 64px), 100% 0, 100% 100%, 0 100%);
+  margin-top: calc(-1 * clamp(28px, 4vw, 64px));
+}
+
+/* Buton industrial me qoshe të prerë */
+.btn-cut {
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%);
+}
+
+/* ============ MARQUEE ============ */
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+.marquee-track {
+  display: inline-flex;
+  animation: marquee-scroll 36s linear infinite;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* ============ SCROLL REVEAL (CSS-only, degradim i qetë) ============ */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation: rise 0.8s ease both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 36%;
+  }
+}
+
+/* ============ ACCORDION ============ */
+details.faq summary {
+  list-style: none;
+  cursor: pointer;
+}
+details.faq summary::-webkit-details-marker {
+  display: none;
+}
+details.faq summary .faq-icon {
+  transition: transform 0.25s ease;
+}
+details.faq[open] summary .faq-icon {
+  transform: rotate(45deg);
+}
+
+/* ============ SCROLLBAR ============ */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0908;
+}
+::-webkit-scrollbar-thumb {
+  background: #2d2a26;
+  border-radius: 8px;
+  border: 3px solid #0a0908;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c11414;
+}
+
+/* ============ PËRMBAJTJA E MIGRUAR ============ */
+.prose-migrated {
+  line-height: 1.85;
+  font-size: 1.0625rem;
+}
+.prose-migrated h2 {
+  font-family: var(--font-anton), Impact, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 1.75rem;
+  letter-spacing: 0.01em;
+  margin: 2.75rem 0 1rem;
+  color: #191614;
+}
+.prose-migrated h2::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 4px;
+  margin-top: 0.625rem;
+  background: #c11414;
+}
+.prose-migrated h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin: 2rem 0 0.75rem;
+  color: #191614;
+}
+.prose-migrated h4 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin: 1.5rem 0 0.5rem;
+  color: #191614;
+}
+.prose-migrated p {
+  margin: 1rem 0;
+}
+.prose-migrated ul,
+.prose-migrated ol {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+.prose-migrated ul {
+  list-style: none;
+  padding-left: 0.25rem;
+}
+.prose-migrated ul > li {
+  position: relative;
+  padding-left: 1.625rem;
+  margin: 0.5rem 0;
+}
+.prose-migrated ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.66em;
+  width: 0.55rem;
+  height: 0.55rem;
+  background: #c11414;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.prose-migrated ol {
+  list-style: decimal;
+}
+.prose-migrated ol > li {
+  margin: 0.5rem 0;
+  padding-left: 0.25rem;
+}
+.prose-migrated a {
+  color: #9b1212;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #fecaca;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s;
+}
+.prose-migrated a:hover {
+  text-decoration-color: #c11414;
+}
+.prose-migrated img {
+  border-radius: 0;
+  clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 0 100%);
+  margin: 2rem auto;
+  max-width: 100%;
+  height: auto;
+}
+.prose-migrated table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  font-size: 0.9375rem;
+}
+.prose-migrated th,
+.prose-migrated td {
+  border: 1px solid #e7e2dc;
+  padding: 0.625rem 0.875rem;
+  text-align: left;
+}
+.prose-migrated th {
+  background: #0a0908;
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+}
+.prose-migrated tr:nth-child(even) td {
+  background: #efece7;
+}
+.prose-migrated blockquote {
+  border-left: 4px solid #c11414;
+  padding: 0.75rem 0 0.75rem 1.375rem;
+  font-style: italic;
+  margin: 2rem 0;
+  color: #57534e;
+  background: #efece7;
 }

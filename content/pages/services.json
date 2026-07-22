@@ -1,0 +1,212 @@
+{
+  "url": "/services/",
+  "id": 40,
+  "title": "Services",
+  "date": "2025-10-03 14:47:53",
+  "modified": "2026-03-17 17:41:40",
+  "elementor": [
+    {
+      "widget": "heading",
+      "text": "Services",
+      "tag": "h1"
+    },
+    {
+      "widget": "button",
+      "text": "Call & Text (929) 720-4223",
+      "link": "tel: (929) 720-4223"
+    },
+    {
+      "widget": "heading",
+      "text": "Our Services",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>We take care of every roofing need at Roof ON – NYC Roofing &amp; Construction Experts with care, skill, and a lot of attention to detail. Our team works hard to keep your property safe and looking its best, whether it's new installations, small repairs, or full replacements. You can always count on us for reliable service, honest communication, and results that last, whether it's your home or a business building.</p>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38394.jpg",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Installing & Fixing Flat Roofs",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Flat roofs are common across Brooklyn homes, apartment buildings, and commercial spaces—and when they’re done right, they can last for decades. Our team installs and repairs flat roofs that stand up to heavy rain, snow, and heat while keeping interiors safe and dry. We focus on solid structure, correct drainage, and clean finishes to avoid water accumulation and leaks.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now",
+      "link": "tel: (929) 720-4223"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Rectangle-402-1.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Shingle Roof Installation & Repair\n",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>We replace and fix shingle roofing systems for residential and light commercial properties in Brooklyn. From the repair of a few shingles to a whole new look, we ensure each section is aligned, sealed, and ventilated accordingly. With attention to detail and dependable materials, your new or repaired shingle roof won’t just protect your property—it’ll make it look better, too.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now ",
+      "link": "tel: (929) 720-4223v"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38397.jpg",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Roof Inspections & Maintenance\n",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Every strong roof starts with consistent care.Our maintenance and inspection services are specifically tailored to locate minor problems before they become costly repairs. We ensure leak detection, crack detection, faulty flashing, and evidence of wear that homeowners tend to overlook. With frequent checks, you'll prevent expensive repairs, prolong the lifespan of your roof, and ensure your property's secure</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now ",
+      "link": "tel: (929) 720-4223"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38395.jpg",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Complete Roof Replacements",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>When repair is not possible, a full roof replacement provides your property with a new beginning. We offer full replacement services for residential, commercial, and industrial properties dealing with everything from removing old materials to installing new ones. Our process is structured, streamlined, and convenient to your timeline. We ensure the new roof fits your property’s structure perfectly and meets local building standards. </p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now ",
+      "link": "tel: (929) 720-4223"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Rectangle-416.webp",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Porcelain Pedestal Pavers System\n",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Porcelain pedestal pavers are an excellent choice for creating modern, low-maintenance rooftop surfaces. We also fit systems that give a clean, fashionable, and flat finish to terraces, roof-top lounges, and external areas on domestic and commercial property. The raised style means that water can flow freely below the surface, leaving surfaces dry and slip-free. They can withstand foot traffic and changes in temperature without cracking.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now",
+      "link": "tel: (929) 720-4223"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38396.jpg",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Wood Deck Tiles System\n",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>There’s nothing quite like the warmth of real wood underfoot. Our wood deck tile systems bring natural beauty to rooftops, patios, and outdoor lounges. We use weather-protected tiles that hold up against rain, snow, and sunlight while staying comfortable year-round. Each tile is placed with precision to ensure even spacing, secure fitting, and proper drainage. The result is a cozy rooftop space that feels timeless and easy to maintain.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now",
+      "link": "tel: (929) 720-4223"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38396.jpg",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Rooftop Deck System Installation\n",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Transforming your roof into a functional outdoor retreat is easier than you think. Our rooftop deck system installations are ideal for both homeowners and property managers who want usable, stylish rooftop spaces. We build strong, weatherproof decks that handle constant exposure while staying safe and comfortable.  From design to completion, we manage everything smoothly, creating rooftop decks perfect for relaxing, entertaining, or simply enjoying the city skyline.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now",
+      "link": "tel: (929) 720-4223"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Rectangle-402-1-1.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "New Skylight & Hatch Installation/Replacement\n",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Adding a skylight or roof hatch can completely change the feel of your home or business. We install and replace skylights and hatches that brighten spaces, improve ventilation, and add easy roof access without compromising safety. Every installation is sealed carefully to prevent leaks and drafts, no matter the season. With precise work and clean finishing, you get all the benefits of natural light and fresh air—without any maintenance headaches.</p>"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now",
+      "link": "tel: (929) 720-4223"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "url": "/about-us/",
+  "id": 38,
+  "title": "About Us",
+  "date": "2025-10-03 14:47:38",
+  "modified": "2025-12-18 13:34:13",
+  "elementor": [
+    {
+      "widget": "heading",
+      "text": "Roof On",
+      "tag": "h2"
+    },
+    {
+      "widget": "heading",
+      "text": "About Us",
+      "tag": "h1"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Led by Jack, our company is committed to providing top-quality customer service, premium products, and the latest technology standards</p>"
+    },
+    {
+      "widget": "button",
+      "text": "Call & Text (929) 720-4223",
+      "link": "tel:(929) 720-4223"
+    },
+    {
+      "widget": "html",
+      "html": "<iframe\r\n    src=\"https://api.leadconnectorhq.com/widget/form/tPiWvLZuucyZkRf6jX9M\"\r\n    style=\"width:100%;height:100%;border:none;border-radius:0px\"\r\n    id=\"inline-tPiWvLZuucyZkRf6jX9M\" \r\n    data-layout=\"{'id':'INLINE'}\"\r\n    data-trigger-type=\"alwaysShow\"\r\n    data-trigger-value=\"\"\r\n    data-activation-type=\"alwaysActivated\"\r\n    data-activation-value=\"\"\r\n    data-deactivation-type=\"neverDeactivate\"\r\n    data-deactivation-value=\"\"\r\n    data-form-name=\"Roof ON NYC Quote Form\"\r\n    data-height=\"1056\"\r\n    data-layout-iframe-id=\"inline-tPiWvLZuucyZkRf6jX9M\"\r\n    data-form-id=\"tPiWvLZuucyZkRf6jX9M\"\r\n    title=\"Roof ON NYC Quote Form\"\r\n        >\r\n</iframe>\r\n<script src=\"https://link.msgsndr.com/js/form_embed.js\"></script>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38389.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "ABOUT COMPANY",
+      "tag": "h3"
+    },
+    {
+      "widget": "heading",
+      "text": "Professional Roofing Experts\n",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Every Brooklyn home has a story—and at <a href=\"https://roofonnyc.com/\" target=\"_blank\" rel=\"noopener\">Roof On NYC</a>, we’re proud to help protect it. What began as a small team with a passion for honest work has grown into a trusted name known for reliability, craftsmanship, and care. We take pride in doing things right the first time, combining years of experience with modern techniques to deliver results that last.</p><p>Our team shares one mission: to protect what matters most to our clients by offering dependable service, clear communication, and genuine dedication to excellence. Every roof we build or repair reflects our values—honesty, skill, and commitment to customer satisfaction.</p>"
+    },
+    {
+      "widget": "button",
+      "text": "Call Now",
+      "link": "tel:(929) 720-4223"
+    },
+    {
+      "widget": "heading",
+      "text": "Book Roofing Inspection",
+      "tag": "h2"
+    },
+    {
+      "widget": "button",
+      "text": "Get call back from us",
+      "link": "tel:(929) 720-4223"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Your roof will require some professional attention for long live.</p>"
+    },
+    {
+      "widget": "form"
+    },
+    {
+      "widget": "heading",
+      "text": "How it’s Work",
+      "tag": "h4"
+    },
+    {
+      "widget": "heading",
+      "text": "From Leaks to Lasting Solutions\n",
+      "tag": "h2"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>When a roof problem hits, you want it handled fast and done right. That’s why our process keeps things simple, honest, and efficient—from the first inspection to the final fix.</p>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38390.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Excellence\n",
+      "tag": "h2"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>We deliver top-quality roofing craftsmanship built to handle Brooklyn’s toughest weather conditions.</p>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38391.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Transparency",
+      "tag": "h2"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>You’ll always know what’s happening, with clear pricing, honest updates, and zero hidden costs.</p>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38392.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Teamwork",
+      "tag": "h2"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Every project succeeds through open communication, shared goals &amp; genuine collaboration with people.</p>"
+    },
+    {
+      "widget": "image",
+      "src": "https://roofonnyc.com/wp-content/uploads/2025/10/Group-38393.png",
+      "alt": ""
+    },
+    {
+      "widget": "heading",
+      "text": "Sustainability",
+      "tag": "h2"
+    },
+    {
+      "widget": "divider",
+      "text": "Divider"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>We employ environmentally friendly products and energy-saving solutions that not only safeguard your property but also the planet.</p>"
+    },
+    {
+      "widget": "heading",
+      "text": "testimonials",
+      "tag": "h4"
+    },
+    {
+      "widget": "heading",
+      "text": "Impressive <br>Words from Customers",
+      "tag": "h2"
+    },
+    {
+      "widget": "shortcode",
+      "shortcode": "[trustindex no-registration=google]"
+    },
+    {
+      "widget": "heading",
+      "text": "Let's Keep Your Home Safe, Dry, and Worry-Free—Together!\n",
+      "tag": "h4"
+    },
+    {
+      "widget": "text-editor",
+      "html": "<p>Your house deserves the attention of professionals who, like you, prioritize quality and integrity. Whether it's the time for a roof check, repair, or full replacement, Roof On simplifies the process, makes it transparent, and hassle-free from beginning to end. Dial now or click \"Schedule My Estimate\" and let's begin!</p>"
+    },
+    {
+      "widget": "button",
+      "text": "Book Free Inspection",
+      "link": "https://roofonnyc.com/contact-us/"
+    }
+  ],
+  "featured_image": "https://roofonnyc.com/wp-content/uploads/2025/10/house-1-1.webp"
+}

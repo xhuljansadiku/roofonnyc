@@ -1,0 +1,73 @@
+# RoofOnNYC — Migrimi WordPress → Next.js — STATUSI
+
+> Përditësoje këtë skedar sa herë mbyllet një pikë. Para launch-it, çdo kuti duhet të jetë ✅ ose e shënuar qëllimisht si "s'do bëhet".
+
+**Përditësuar së fundi:** 2026-07-21
+
+**Struktura:** të gjitha materialet burimore (backup WP, sitemap-e, CSV, schema, GTM, robots) janë te `wp-material/`. Imazhet e shkarkuara nga siti live do të futen po aty (`wp-material/wp-uploads/`) pas përfundimit të shkarkimit. Rrënja e projektit mbetet për Next.js.
+
+---
+
+## ❌ ÇFARË NA MUNGON AKOMA (bllokuese ose në pritje)
+
+- [ ] **GA4 Measurement ID (G-XXXXXXX)** — kërkuar nga klienti me email; jeton brenda GTM container-it. S'na bllokon ndërtimin (GTM-ja mjafton), por duhet verifikuar PARA launch-it që GA4 po merr të dhëna.
+- [ ] **Google Search Console access** — kërkuar nga klienti me email. Duhet për: submit sitemap i ri, monitorim indeksimi pas launch-it.
+- [x] ~~Imazhet nga siti live~~ ✅ **U SHKARKUAN** (2026-07-19): 465 skedarë / 336 MB në `wp-material/wp-uploads/` (2025 + 2026). Të gjitha imazhet reale u morën; 29 referencat e munguara janë artefakte LiteSpeed/variante inekzistente (lista: `wp-material/referenca-stale-404.txt`). 788 referenca të vjetra 2017–2022 ishin mbetje demo Elementor — s'ekzistojnë në server, s'na duhen.
+- [ ] **Kodi i widget-it Trustindex** — vendimi u mor (✅ live widget), por duhet embed code i ri nga llogaria Trustindex e klientit (ose e rikrijojmë falas me Google Place ID e biznesit).
+- [ ] **⚠️ GHL Inbound Webhook — KRITIKE PARA LAUNCH-IT** — formulari tani është NATIVE (jo iframe): dërgon te `/api/lead`, që përcjell te GoHighLevel përmes webhook-ut. Duhet: në llogarinë GHL të klientit → Automation → Create Workflow → Trigger "Inbound Webhook" → kopjo URL-në → vendose si `GHL_LEAD_WEBHOOK_URL` në env të hostingut (shih `.env.example`). Pa të, formulari u tregon vizitorëve telefonin si fallback (asnjë lead s'humbet në heshtje, por s'shkon në GHL). TEST para launch-it: submit real → kontakti shfaqet në GHL.
+
+## ✔️ VENDIME TË MARRA (2026-07-19)
+
+- **Dizajni:** i ri, modern — ruhet brandi (logo, ngjyra, përmbajtje), jo kopje piksel-për-piksel e Elementor-it
+- **Testimonials:** widget Trustindex live (reviews live nga Google, si në sitin e vjetër)
+- **Formulari:** iframe embed GoHighLevel (Form ID ekzistues) — native form me API mbetet si përmirësim i mëvonshëm
+
+## ✅ ÇFARË KEMI (verifikuar më 2026-07-19)
+
+- [x] Backup DB i plotë (`db.gz` → 171 MB SQL, prefix `wpih_`) — përmbajtja, Elementor JSON, gjithçka
+- [x] Struktura e URL-ve — sitemap-et Yoast (≈32 faqe, ≈20 postime, 6 kategori, 1 author)
+- [x] SEO titles + meta descriptions — **në tabelën `wpih_yoast_indexable`** (CSV-ja ka vetëm titles — mos e përdor si burim kryesor)
+- [x] Schema homepage (Yoast): WebPage, WebSite, Organization, BreadcrumbList, ImageObject
+- [x] GTM Container ID: `GTM-NN9KXN54` (+ snippet i plotë në `Google Tag Manager.txt`)
+- [x] GoHighLevel form: iframe `https://api.leadconnectorhq.com/widget/form/tPiWvLZuucyZkRf6jX9M`, Form ID `tPiWvLZuucyZkRf6jX9M`, "Roof ON NYC Quote Form" + script `link.msgsndr.com/js/form_embed.js`
+- [x] robots.txt aktual: `user-agent: *` / `disallow:` bosh / `crawl-delay: 60` (screenshot)
+- [x] Redirects ekzistuese: **konfirmuar që s'ka fare** — duhen vetëm nëse ndryshojmë URL gjatë migrimit
+- [x] Alt text: 25 imazhe me alt në DB (`_wp_attachment_image_alt`) — pjesa tjetër duhen shkruar të reja
+
+## 📋 PUNË QË S'KA FILLUAR AKOMA (plani, Hapi 2+)
+
+- [x] Plani i detajuar i punës (Hapi 2) — u paraqit; vendimet kryesore u morën (shih "Vendime")
+- [x] Setup Next.js ✅ (2026-07-19): Next 16.2.10, App Router, TS, Tailwind 4, `trailingSlash: true` — build OK
+- [x] Integrimi GTM ✅ — `GTM-NN9KXN54` në `app/layout.tsx` (script + noscript); GA4 verifikohet në pre-launch
+- [x] **Faza 2 — Nxjerrja e përmbajtjes ✅ (2026-07-19):** 35 faqe + 17 postime (52/52 publish) të nxjerra nga db.sql në `content/` (pages/, posts/, alt-text.json, index.json). Elementor JSON i konvertuar në listë widget-esh të pastra (heading/tekst/imazh/buton); postimet me HTML të plotë + kategori. GHL iframe + Google Maps embed të kapura te contact-us. Shënim: `/home/` në WP servirej si `/` (front page statik); `/blog/` është listing dinamik pa përmbajtje.
+- [x] **Faza 3 — Ndërtimi i faqeve ✅ (2026-07-19):** 63 rrugë statike, build OK. Header (nav + dropdown services + telefon CTA), Footer (services + 18 zona + company), dizajn i ri (e kuqja e brandit + slate). Template: PageTemplate (hero + seksione nga widget-et e migruara), PostTemplate (artikull i plotë), blog/ + category/[slug] listing. Verifikuar në server real: titles/descriptions Yoast 1:1, GTM, GHL iframe te contact.
+- [x] Migrimi metadata SEO ✅ — çdo faqe merr title + description nga `wpih_yoast_indexable`; postimet pa description marrin excerpt nga vetë teksti. **Mbeten 4 faqe pa description** (blog/ ka një të shkruar minimal; contact-us/, gallery/, thank-you/ pa fare) — për t'u kuruar në pre-launch.
+- [x] Formulari GoHighLevel ✅ — `components/GhlForm.tsx` (iframe + form_embed.js), renderohet automatikisht kudo ku faqja e vjetër e kishte (contact-us + faqet me formular inline).
+- [ ] Schema markup: homepage (5 llojet ekzistuese + **LocalBusiness/RoofingContractor** — e re) + faqet e lokacioneve me `areaServed`
+- [ ] Formulari GoHighLevel (vendos: iframe embed vs native form + API)
+- [ ] Redirect mapping 301 (vetëm për URL që ndryshojnë, nëse ka)
+- [ ] Alt text për të gjitha imazhet (25 ekzistuese nga DB + të rejat)
+- [ ] Testimonials (sipas vendimit lart)
+- [x] robots.txt i ri ✅ — `app/robots.ts`, pa crawl-delay + sitemap.xml dinamik me të 52 URL-të (`app/sitemap.ts`)
+- [x] **Homepage bespoke redesign ✅ (2026-07-21):** `/` s'kalon më nga auto-renderer-i gjenerik (WidgetRenderer) — `components/Home.tsx` i dedikuar, ndërtuar vetëm me tekst real nga `content/pages/home.json` (+ tekstet "Six Reasons" të rikuperuara nga `db.gz`, që s'ishin kapur në ekstraktimin e Fazës 2 — shih `title_text_b`/`description_text_b` te flip-box widgets). Foto reale pune nga `wp-material/wp-uploads` (jo stock): hero = rooftop deck me skyline Manhattan-i. Paleta e brand-it (`--color-brand-*` te `globals.css`) u përditësua me vlerat e sakta të nxjerra me pixel-sampling nga logo (600=#AA1018, 800=#690B0C) + `--color-ember` (#E8383A) si theks. **Testimonials është hequr përkohësisht nga homepage** — mbetet i varur nga embed code i Trustindex (shih bllokuesin lart); mos shto testimonials të rreme. Faqet e tjera (services/, lokacionet, blog) mbeten ende me PageTemplate/WidgetRenderer gjenerik — nuk u prekën.
+- [x] **CRO/UX pass ✅ (2026-07-21):** klienti solli një brief CRO (charcoal+amber, before/after slider, cost estimator, neighborhood map, video testimonials). U rikonciliua me realitetin — dokumentuar si artifact "UX/UI Blueprint" (jo skedar në repo, publikuar në sesionin e Claude). Nga ai blueprint, u zbatuan pjesët "zero input":
+  - `--color-amber` (#F26522) + `--color-amber-ink` te `globals.css` — theks urgjence, i ndarë nga e kuqja e brandit (jo CTA kryesor)
+  - `components/StickyMobileBar.tsx` — shirit fiks poshtë vetëm mobile (<640px): Call 24/7 (e kuqe) + Free Quote (amber), lidhur në `app/layout.tsx` (site-wide)
+  - Badge "24/7 Emergency" te `components/Header.tsx` trust bar (mbështetur nga FAQ real: "emergency roof repair team... available 24/7")
+  - `components/Counter.tsx` — numrat e stats (2.5k/84/12+/05) animohen nga 0 kur hyjnë në ekran (IntersectionObserver, zero libra)
+  - **Before/After real** — seksion i ri "Flat Roofs & Brownstones" në Home.tsx, mes About dhe Services: 3 çifte before/after **gjetur në arkiv** (`public/wp-content/uploads/2026/03/Blank-2-Grids-Collage-{1,2,6}.png` — koleksione të gatshme nga puna reale e Roof On, jo stock Unsplash siç ishte planifikuar fillimisht). Teksti real nga `content/pages/flat-roof-installation-repair.json` (përmend "brownstones in Park Slope").
+  - Link real "See our reviews on Google" te fundi i seksionit "Why Us" → `google.com/maps?cid=18255031662204915150` (CID i nxjerrë nga Place ID real në embed-in e vjetër të hartës te contact-us.json) — jo yje/recensione të shpikura, thjesht portë reale drejt Google.
+  - Ikonat e "Standard Working Process" (Group-38390..93) u rritën h-16→h-20 + `w-auto` (aspect ratio i saktë, s'shtrembërohen më).
+  - **Neighborhood coverage ✅ (2026-07-22):** seksion i ri "Where We Work" në Home.tsx (mes Services dhe Why Us) — 18 faqet reale të lokacioneve grupuar në 6 rajone (Brooklyn HQ, Queens, Manhattan, Staten Island, Long Island, New Jersey), secili areal një pill i klikueshëm drejt faqes reale.
+  - **Gallery lightbox ✅ (2026-07-22):** `components/Lightbox.tsx` (klikim → modal fullscreen, prev/next, Escape/arrow keys, counter). Lidhur te "Latest Projects" në homepage + rregulluar `/gallery/` (widget-i "gallery" i Elementor-it ishte bosh më parë — tani shfaq të njëjtat 6 foto reale me lightbox). Verifikuar me build + Playwright (klikim, navigim, mbyllje, s'ka console errors).
+  - **Vendim i hapur:** a e zgjerojmë trajtimin bespoke (si homepage) edhe te faqet e shërbimeve/lokacioneve, apo mbetet homepage flagship i vetëm? Klienti s'ka vendosur ende.
+
+## 🚀 PRE-LAUNCH CHECKLIST (mos u nis pa këto)
+
+- [ ] Test i çdo URL-je të vjetër → përgjigjet 200 ose 301 drejt faqes së duhur
+- [ ] GTM firing + GA4 merr të dhëna (Tag Assistant / Realtime)
+- [ ] Test formulari GHL — submission mbërrin në GoHighLevel + faqja `/thank-you/`
+- [ ] Validim schema me Rich Results Test (homepage + 2-3 faqe lokacionesh)
+- [ ] Performance check (Lighthouse / PageSpeed)
+- [ ] robots.txt i ri live + sitemap i ri i submit-uar në Search Console (kërkon aksesin ↑)
+- [ ] Verifikim manual: telefoni `(929) 720-4223`, adresa, orari — të njëjta kudo (faqe + schema)
