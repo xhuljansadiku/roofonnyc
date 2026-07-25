@@ -61,6 +61,10 @@
   - **Neighborhood coverage ✅ (2026-07-22):** seksion i ri "Where We Work" në Home.tsx (mes Services dhe Why Us) — 18 faqet reale të lokacioneve grupuar në 6 rajone (Brooklyn HQ, Queens, Manhattan, Staten Island, Long Island, New Jersey), secili areal një pill i klikueshëm drejt faqes reale.
   - **Gallery lightbox ✅ (2026-07-22):** `components/Lightbox.tsx` (klikim → modal fullscreen, prev/next, Escape/arrow keys, counter). Lidhur te "Latest Projects" në homepage + rregulluar `/gallery/` (widget-i "gallery" i Elementor-it ishte bosh më parë — tani shfaq të njëjtat 6 foto reale me lightbox). Verifikuar me build + Playwright (klikim, navigim, mbyllje, s'ka console errors).
   - **Vendim i hapur:** a e zgjerojmë trajtimin bespoke (si homepage) edhe te faqet e shërbimeve/lokacioneve, apo mbetet homepage flagship i vetëm? Klienti s'ka vendosur ende.
+- **Design review + fixes ✅ (2026-07-25):** review live me Playwright (screenshots reale desktop+mobile) zbuloi 2 probleme, të dyja u rregulluan:
+  - **Logo bug fix** — `fulllogo_transparent_nobuffer.png` (wordmark-i raster "ROOF ON") kishte "speed lines" dekorative që bëheshin "zhurmë"/mjegull në madhësinë e header-it (40px) pas `invert` filter. U zëvendësua me: `public/img/roofon-icon.png` (vetëm ikona "R", cropped e pastër nga po ai file burimor) + tekst HTML "ROOF ON" në fontin display (Anton) — i mprehtë në çdo madhësi. Ndryshuar te `components/Header.tsx` dhe `components/Footer.tsx`.
+  - **Before/After curation** — seksioni kishte 25 çifte (50 foto) si mur i vetëm, tani rendor: **6 të kuruara** (shingle repair, flat roof + skyline Manhattan, skylight, brownstone me krew, 2 transformime deck-i) + buton **"Show N More Projects"** që zbulon pjesën tjetër (19) client-side. Logjika e kurimit + alt text specifik për secilën te `lib/before-after.ts`; komponent i ri `components/BeforeAfterGallery.tsx` (wrap mbi `Lightbox`).
+  - Testimonials mbetet i shtyrë me qëllim te fundi i procesit (varet nga Trustindex embed — shih bllokuesin lart); klienti konfirmoi renditjen: logo → before/after → testimonials.
 
 ## 🚀 PRE-LAUNCH CHECKLIST (mos u nis pa këto)
 

@@ -34,15 +34,23 @@ export default function Header({ services }: { services: NavLink[] }) {
       {/* Navigimi kryesor */}
       <div className="border-b border-white/[0.07]">
         <div className="mx-auto flex h-[74px] max-w-[1400px] items-center justify-between gap-6 px-4 sm:px-6">
-          <Link href="/" aria-label="Roof On — Home" onClick={() => setOpen(false)} className="shrink-0">
+          <Link
+            href="/"
+            aria-label="Roof On — Home"
+            onClick={() => setOpen(false)}
+            className="group flex shrink-0 items-center gap-2.5"
+          >
             <Image
-              src="/wp-content/uploads/2025/10/fulllogo_transparent_nobuffer.png"
-              alt="Roof On — NYC Roofing & Waterproofing Experts"
-              width={128}
-              height={76}
+              src="/img/roofon-icon.png"
+              alt=""
+              width={112}
+              height={109}
               priority
-              className="h-10 w-auto brightness-0 invert transition hover:brightness-100 hover:invert-0"
+              className="h-9 w-auto"
             />
+            <span className="display text-[21px] leading-none tracking-wide text-white">
+              ROOF <span className="text-brand-500 transition group-hover:text-white">ON</span>
+            </span>
           </Link>
 
           {/* Desktop */}

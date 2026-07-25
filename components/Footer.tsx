@@ -15,13 +15,18 @@ export default function Footer({ services, locations }: { services: NavLink[]; l
         {/* Kolonat */}
         <div className="grid gap-14 py-16 md:grid-cols-2 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Image
-              src="/wp-content/uploads/2025/10/fulllogo_transparent_nobuffer.png"
-              alt={`${SITE_NAME} logo`}
-              width={128}
-              height={76}
-              className="h-14 w-auto brightness-0 invert"
-            />
+            <div className="flex items-center gap-3">
+              <Image
+                src="/img/roofon-icon.png"
+                alt=""
+                width={112}
+                height={109}
+                className="h-12 w-auto"
+              />
+              <span className="display text-[26px] leading-none tracking-wide text-white">
+                ROOF <span className="text-brand-500">ON</span>
+              </span>
+            </div>
             <p className="mt-6 max-w-sm text-[15px] leading-7">
               NYC Roofing &amp; Waterproofing Experts. Family-owned, licensed &amp; insured roofing
               contractors serving New York City.

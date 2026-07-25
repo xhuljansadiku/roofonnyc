@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { PHONE } from "@/lib/site";
 import { GALLERY_IMAGES } from "@/lib/gallery";
-import { BEFORE_AFTER_IMAGES } from "@/lib/before-after";
+import { BEFORE_AFTER_IMAGES, BEFORE_AFTER_CURATED_COUNT } from "@/lib/before-after";
 import { REGIONS } from "@/lib/areas";
 import Marquee from "./Marquee";
 import GhlForm from "./GhlForm";
 import Counter from "./Counter";
 import Lightbox from "./Lightbox";
+import BeforeAfterGallery from "./BeforeAfterGallery";
 
 const TEL = `tel:${PHONE.replace(/[^0-9+]/g, "")}`;
 const U = "/wp-content/uploads/2025/10";
@@ -302,11 +303,7 @@ export default function Home() {
             </p>
           </div>
 
-          <Lightbox
-            images={BEFORE_AFTER_IMAGES}
-            className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
-            aspect="aspect-square"
-          />
+          <BeforeAfterGallery images={BEFORE_AFTER_IMAGES} initialCount={BEFORE_AFTER_CURATED_COUNT} />
 
           <Link
             href="/services/flat-roof-installation-repair/"
