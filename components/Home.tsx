@@ -172,7 +172,7 @@ export default function Home() {
         <div className="absolute inset-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={`${U}/Group-38397.jpg`}
+            src="/img/hero-rooftop.jpg"
             alt="Rooftop deck installation overlooking the Manhattan skyline"
             className="h-full w-full object-cover"
           />
