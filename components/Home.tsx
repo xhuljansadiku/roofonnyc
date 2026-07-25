@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { PHONE } from "@/lib/site";
 import { GALLERY_IMAGES } from "@/lib/gallery";
+import { BEFORE_AFTER_IMAGES } from "@/lib/before-after";
+import { REGIONS } from "@/lib/areas";
 import Marquee from "./Marquee";
 import GhlForm from "./GhlForm";
 import Counter from "./Counter";
@@ -101,57 +103,6 @@ const PROCESS = [
   { n: "02", title: "Quality", icon: `${U}/Group-38391.png`, text: "We build with meticulous craftsmanship, ensuring projects stand the test of time." },
   { n: "03", title: "Teamwork", icon: `${U}/Group-38392.png`, text: "We earn trust through honesty and ethical conduct in every interaction." },
   { n: "04", title: "Sustainability", icon: `${U}/Group-38393.png`, text: "We minimize our construction footprint and embrace eco-friendly practices for a greener future." },
-];
-
-// Koleksione reale before/after nga puna e Roof On (jo stock) — 2000×2000, ndarë vertikalisht më 50%.
-const B2 = "/wp-content/uploads/2026/03";
-const BEFORE_AFTER = [
-  {
-    src: `${B2}/Blank-2-Grids-Collage-6.png`,
-    caption: "Flat Roof Coating",
-    alt: "Worn flat roof compared to the same roof freshly coated, Brooklyn",
-  },
-  {
-    src: `${B2}/Blank-2-Grids-Collage-1.png`,
-    caption: "Full Roof Replacement",
-    alt: "Roof stripped down to the deck compared to the finished new roof, Brooklyn",
-  },
-  {
-    src: `${B2}/Blank-2-Grids-Collage-2.png`,
-    caption: "Shingle Roof Repair",
-    alt: "Torn-off shingle roof during work compared to the finished new shingle roof",
-  },
-];
-
-// Zonat e mbulimit reale (18 faqe lokacioni) të grupuara sipas rajonit — shih content/pages/*-ny.json
-const REGIONS: { name: string; areas: { label: string; href: string }[] }[] = [
-  { name: "Brooklyn", areas: [{ label: "Brooklyn (HQ)", href: "/contact-us/" }] },
-  {
-    name: "Queens",
-    areas: [
-      { label: "Astoria", href: "/astoria-ny/" },
-      { label: "Elmhurst", href: "/elmhurst-ny/" },
-      { label: "Jamaica", href: "/jamaica-ny/" },
-      { label: "Queens", href: "/queens-ny/" },
-    ],
-  },
-  { name: "Manhattan", areas: [{ label: "Manhattan", href: "/manhattan-ny/" }] },
-  { name: "Staten Island", areas: [{ label: "Staten Island", href: "/staten-island-ny/" }] },
-  {
-    name: "Long Island",
-    areas: [
-      { label: "Long Beach", href: "/long-beach-ny/" },
-      { label: "Oceanside", href: "/oceanside-ny/" },
-    ],
-  },
-  {
-    name: "New Jersey",
-    areas: [
-      { label: "Jersey City", href: "/jersey-city-ny/" },
-      { label: "Harrison", href: "/roof-installation-harrison-ny/" },
-      { label: "Newark", href: "/roof-replacement-newark-ny/" },
-    ],
-  },
 ];
 
 const FAQ = [
@@ -351,31 +302,11 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="mt-14 grid gap-6 sm:grid-cols-3">
-            {BEFORE_AFTER.map((b) => (
-              <div key={b.src} className="group relative overflow-hidden bg-ink-soft">
-                <div className="relative aspect-[1/1] overflow-hidden">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={b.src}
-                    alt={b.alt}
-                    loading="lazy"
-                    className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-                  />
-                  <span className="absolute left-3 top-3 bg-ink/80 px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-stone-300 backdrop-blur-sm">
-                    Before
-                  </span>
-                  <span className="absolute right-3 top-3 bg-brand-600 px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-white">
-                    After
-                  </span>
-                </div>
-                <div className="p-5">
-                  <p className="text-sm font-extrabold uppercase tracking-[0.08em] text-white">{b.caption}</p>
-                  <p className="mt-1.5 text-xs font-bold uppercase tracking-[0.1em] text-stone-500">Real Project · Brooklyn, NY</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <Lightbox
+            images={BEFORE_AFTER_IMAGES}
+            className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
+            aspect="aspect-square"
+          />
 
           <Link
             href="/services/flat-roof-installation-repair/"

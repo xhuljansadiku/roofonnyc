@@ -8,10 +8,12 @@ export default function Lightbox({
   images,
   className,
   itemClassNames,
+  aspect = "aspect-[4/3]",
 }: {
   images: Img[];
   className?: string;
   itemClassNames?: string[];
+  aspect?: string;
 }) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
@@ -57,7 +59,7 @@ export default function Lightbox({
               src={img.src}
               alt={img.alt}
               loading="lazy"
-              className="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-110"
+              className={`${aspect} w-full object-cover transition duration-700 group-hover:scale-110`}
             />
             <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent opacity-0 transition duration-300 group-hover:opacity-100" />
             <div aria-hidden className="absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-brand-600 transition duration-300 group-hover:scale-x-100" />

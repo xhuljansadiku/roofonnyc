@@ -147,7 +147,7 @@ export default function Header({ services }: { services: NavLink[] }) {
 
         {/* Mobile */}
         {open && (
-          <nav className="grain max-h-[calc(100vh-111px)] overflow-y-auto border-t border-white/10 bg-ink px-5 pb-10 pt-4 lg:hidden">
+          <nav className="grain max-h-[calc(100vh-111px)] overflow-y-auto border-t border-white/10 bg-ink px-5 pb-28 pt-4 lg:hidden">
             <Link href="/" className="display block py-3.5 text-3xl text-white" onClick={() => setOpen(false)}>Home</Link>
             <Link href="/about-us/" className="display block py-3.5 text-3xl text-white" onClick={() => setOpen(false)}>About</Link>
             <button

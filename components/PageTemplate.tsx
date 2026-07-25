@@ -1,9 +1,11 @@
 import Link from "next/link";
-import { PageContent, Widget, localizeUrl, servicePages, plainText } from "@/lib/content";
+import { PageContent, Widget, localizeUrl, servicePages, locationPages, plainText } from "@/lib/content";
 import { PHONE } from "@/lib/site";
+import { allAreas } from "@/lib/areas";
 import WidgetRenderer from "./WidgetRenderer";
 import CtaBanner from "./CtaBanner";
 import Marquee from "./Marquee";
+import RelatedLinks from "./RelatedLinks";
 
 const TEL = `tel:${PHONE.replace(/[^0-9+]/g, "")}`;
 
@@ -97,6 +99,24 @@ export default function PageTemplate({
   const { head, tail } = splitTitle(title);
   const marqueeItems = servicePages().map((s) => plainText(s.title));
 
+  const isServicePage = servicePages().some((s) => s.url === page.url);
+  const isLocationPage = locationPages().some((l) => l.url === page.url);
+  const related = isServicePage
+    ? {
+        kicker: "Explore More",
+        title: "More Services You Might Need",
+        items: servicePages()
+          .filter((s) => s.url !== page.url)
+          .map((s) => ({ label: plainText(s.title), href: s.url })),
+      }
+    : isLocationPage
+      ? {
+          kicker: "Coverage",
+          title: "We Also Cover These Areas",
+          items: allAreas().filter((a) => a.href !== page.url),
+        }
+      : null;
+
   return (
     <>
       {/* ============ HERO — kompakte, brenda një ekrani ============ */}
@@ -180,6 +200,7 @@ export default function PageTemplate({
       </section>
 
       <WidgetRenderer widgets={rest} />
+      {related && <RelatedLinks kicker={related.kicker} title={related.title} items={related.items} />}
       <CtaBanner />
     </>
   );
