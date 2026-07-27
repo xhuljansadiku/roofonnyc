@@ -2,10 +2,12 @@ import Link from "next/link";
 import { PageContent, Widget, localizeUrl, servicePages, locationPages, plainText } from "@/lib/content";
 import { PHONE } from "@/lib/site";
 import { allAreas } from "@/lib/areas";
+import { getServiceGallery, getServiceGalleryLabel } from "@/lib/service-gallery";
 import WidgetRenderer from "./WidgetRenderer";
 import CtaBanner from "./CtaBanner";
 import Marquee from "./Marquee";
 import RelatedLinks from "./RelatedLinks";
+import BeforeAfterGallery from "./BeforeAfterGallery";
 
 const TEL = `tel:${PHONE.replace(/[^0-9+]/g, "")}`;
 
@@ -101,6 +103,9 @@ export default function PageTemplate({
 
   const isServicePage = servicePages().some((s) => s.url === page.url);
   const isLocationPage = locationPages().some((l) => l.url === page.url);
+  const serviceSlug = page.url.replace("/services/", "").replaceAll("/", "");
+  const galleryImages = isServicePage ? getServiceGallery(serviceSlug) : [];
+  const galleryLabel = isServicePage ? getServiceGalleryLabel(serviceSlug) : undefined;
   const related = isServicePage
     ? {
         kicker: "Explore More",
@@ -200,6 +205,27 @@ export default function PageTemplate({
       </section>
 
       <WidgetRenderer widgets={rest} />
+
+      {galleryImages.length > 0 && (
+        <section className="grain relative overflow-hidden bg-ink py-20">
+          <div aria-hidden className="bg-blueprint absolute inset-0" />
+          <div className="relative mx-auto max-w-[1400px] px-4 sm:px-6">
+            <div className="max-w-2xl">
+              <p className="flex items-center gap-2.5 text-[11px] font-extrabold uppercase tracking-[0.28em] text-brand-500">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden>
+                  <path d="M3 18L12 6l9 12" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
+                </svg>
+                Our Work
+              </p>
+              <h2 className="display mt-4 text-4xl text-white sm:text-5xl">Recent {galleryLabel} Projects</h2>
+              <div aria-hidden className="mt-6 h-1 w-16 bg-brand-600" />
+            </div>
+
+            <BeforeAfterGallery images={galleryImages} initialCount={6} />
+          </div>
+        </section>
+      )}
+
       {related && <RelatedLinks kicker={related.kicker} title={related.title} items={related.items} />}
       <CtaBanner />
     </>
