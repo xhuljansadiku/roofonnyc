@@ -134,7 +134,7 @@ export default function PageTemplate({
 
         <div className="relative mx-auto flex max-w-[1400px] items-center px-4 py-12 sm:px-6 lg:min-h-[560px] lg:py-16">
           <div className="grid w-full items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]">
-            <div>
+            <div className="min-w-0">
               {!isHome && (
                 <nav aria-label="Breadcrumb" className="mb-5 flex items-center gap-2.5 text-[11px] font-extrabold uppercase tracking-[0.2em] text-stone-500">
                   <Link href="/" className="transition hover:text-white">Home</Link>
@@ -152,7 +152,7 @@ export default function PageTemplate({
                 NYC Roofing &amp; Waterproofing Experts
               </p>
 
-              <h1 className="display mt-5 text-[clamp(2.25rem,4.6vw,4.25rem)] text-white">
+              <h1 className="display mt-5 break-words text-[clamp(1.6rem,4.6vw,4.25rem)] text-white">
                 {head}
                 {tail && <span className="text-brand-500"> {tail}</span>}
               </h1>

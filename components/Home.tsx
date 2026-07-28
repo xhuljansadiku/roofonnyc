@@ -180,10 +180,10 @@ export default function Home() {
           <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/40 to-transparent" />
         </div>
 
-        <div className="relative mx-auto flex max-w-[1400px] flex-col justify-end px-4 pb-16 pt-36 sm:px-6 lg:min-h-[92vh] lg:pb-24 lg:pt-48">
-          <div className="max-w-2xl reveal">
+        <div className="relative mx-auto flex max-w-[1400px] min-w-0 flex-col justify-end px-4 pb-16 pt-36 sm:px-6 lg:min-h-[92vh] lg:pb-24 lg:pt-48">
+          <div className="reveal min-w-0 max-w-2xl">
             <Kicker text="Roof On — NYC Roofing & Construction Experts" />
-            <h1 className="display mt-5 text-[clamp(2.6rem,6vw,5.25rem)] text-white">
+            <h1 className="display mt-5 break-words text-[clamp(1.6rem,6vw,5.25rem)] text-white">
               Best Quality Roofing
               <br />
               <span className="text-brand-500">Services</span> at Affordable Prices

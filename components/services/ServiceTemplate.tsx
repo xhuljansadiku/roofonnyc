@@ -81,7 +81,7 @@ export default function ServiceTemplate({ config, breadcrumb }: { config: Servic
           <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/50 to-transparent" />
         </div>
 
-        <div className="relative mx-auto flex max-w-[1400px] flex-col justify-end px-4 pb-16 pt-32 sm:px-6 lg:min-h-[86vh] lg:pb-24 lg:pt-40">
+        <div className="relative mx-auto flex max-w-[1400px] min-w-0 flex-col justify-end px-4 pb-16 pt-32 sm:px-6 lg:min-h-[86vh] lg:pb-24 lg:pt-40">
           <nav aria-label="Breadcrumb" className="reveal mb-6 flex items-center gap-2.5 text-[11px] font-extrabold uppercase tracking-[0.2em] text-stone-500">
             <Link href="/" className="transition hover:text-white">Home</Link>
             <svg width="9" height="9" viewBox="0 0 24 24" fill="none" aria-hidden className="text-brand-600">
@@ -90,9 +90,9 @@ export default function ServiceTemplate({ config, breadcrumb }: { config: Servic
             <span className="text-stone-300">{breadcrumb}</span>
           </nav>
 
-          <div className="max-w-2xl reveal">
+          <div className="reveal min-w-0 max-w-2xl">
             <Kicker text={config.kicker} />
-            <h1 className="display mt-5 text-[clamp(2.5rem,5.5vw,4.75rem)] text-white">
+            <h1 className="display mt-5 break-words text-[clamp(1.7rem,5.5vw,4.75rem)] text-white">
               {config.h1.map((line, i) => (
                 <span key={i}>
                   {i === config.h1.length - 1 ? <span className="text-brand-500">{line}</span> : line}

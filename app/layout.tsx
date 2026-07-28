@@ -6,6 +6,7 @@ import { servicePages, locationPages, plainText } from "@/lib/content";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StickyMobileBar from "@/components/StickyMobileBar";
+import BackToTop from "@/components/BackToTop";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -60,6 +61,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div className="flex-1">{children}</div>
         <Footer services={services} locations={locations} />
         <StickyMobileBar />
+        <BackToTop />
       </body>
     </html>
   );
