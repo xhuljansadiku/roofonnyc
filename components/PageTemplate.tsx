@@ -48,7 +48,7 @@ function splitHero(widgets: Widget[]): { h1?: string; sub?: string; badges?: str
         sub = plain;
       }
     }
-    // badges: rresht "Free Inspection - Free Maintenance - ..." (si sub ose si widget pasues)
+    // badges: rresht "Free Inspection - Free Estimate - ..." (si sub ose si widget pasues)
     const tryBadges = (t: string): string[] | null => {
       const parts = t.split(/\s+[-·|]\s+/).map((s) => s.trim()).filter(Boolean);
       return parts.length >= 3 && parts.every((p) => p.length < 40) ? parts : null;

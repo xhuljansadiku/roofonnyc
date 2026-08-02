@@ -9,7 +9,7 @@ import BeforeAfterGallery from "../BeforeAfterGallery";
 import Marquee from "../Marquee";
 
 const TEL = `tel:${PHONE.replace(/[^0-9+]/g, "")}`;
-const BADGES = ["Free Inspection", "Free Maintenance", "25+ Years Warranty", "Licensed & Insured"];
+const BADGES = ["Free Inspection", "Free Estimate", "25+ Years Warranty", "Licensed & Insured"];
 
 export type ServiceCard = { title: string; text: string; points: string[]; icon: React.ReactNode };
 export type ServiceReason = { title: string; text: string };

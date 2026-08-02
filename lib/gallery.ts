@@ -1,11 +1,8 @@
 // Foto reale të projekteve — përdoren te homepage dhe te faqja /gallery/
-const U = "/wp-content/uploads/2025/10";
+// Rrjedh nga i njëjti pool i verifikuar si before/after (dërguar nga klienti), duke lënë jashtë
+// ato 6 që janë kuruar tashmë për seksionin Before/After në homepage — shmang përsëritjen.
+import { BEFORE_AFTER_IMAGES, BEFORE_AFTER_CURATED_COUNT } from "./before-after";
 
-export const GALLERY_IMAGES: { src: string; alt: string }[] = [
-  { src: `${U}/Rectangle-402-1.png`, alt: "Completed flat roof installation on a Brooklyn brownstone" },
-  { src: `${U}/Rectangle-403.png`, alt: "New shingle roof replacement, Brooklyn NY" },
-  { src: `${U}/Rectangle-404.png`, alt: "Rooftop deck installation with Manhattan skyline view" },
-  { src: `${U}/Rectangle-411.webp`, alt: "Waterproofed foundation wall, Brooklyn residential project" },
-  { src: `${U}/Rectangle-416.webp`, alt: "Skylight and hatch installation on a flat roof" },
-  { src: `${U}/Rectangle-432.png`, alt: "Gutter and metal flashing installation, Brooklyn NY" },
-];
+export const GALLERY_IMAGES: { src: string; alt: string }[] = BEFORE_AFTER_IMAGES.slice(
+  BEFORE_AFTER_CURATED_COUNT,
+);

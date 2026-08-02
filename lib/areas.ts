@@ -12,21 +12,7 @@ export const REGIONS: { name: string; areas: { label: string; href: string }[] }
   },
   { name: "Manhattan", areas: [{ label: "Manhattan", href: "/manhattan-ny/" }] },
   { name: "Staten Island", areas: [{ label: "Staten Island", href: "/staten-island-ny/" }] },
-  {
-    name: "Long Island",
-    areas: [
-      { label: "Long Beach", href: "/long-beach-ny/" },
-      { label: "Oceanside", href: "/oceanside-ny/" },
-    ],
-  },
-  {
-    name: "New Jersey",
-    areas: [
-      { label: "Jersey City", href: "/jersey-city-ny/" },
-      { label: "Harrison", href: "/roof-installation-harrison-ny/" },
-      { label: "Newark", href: "/roof-replacement-newark-ny/" },
-    ],
-  },
+  { name: "Long Island City", areas: [{ label: "Long Island City", href: "/queens-ny/" }] },
 ];
 
 export function allAreas(): { label: string; href: string }[] {

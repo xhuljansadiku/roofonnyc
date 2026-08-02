@@ -48,8 +48,8 @@ export default function Header({ services }: { services: NavLink[] }) {
               priority
               className="h-9 w-auto"
             />
-            <span className="display text-[21px] leading-none tracking-wide text-white">
-              ROOF <span className="text-brand-500 transition group-hover:text-white">ON</span>
+            <span className="display text-[21px] leading-none tracking-wide text-brand-400">
+              ROOF <span className="text-brand-600 transition group-hover:text-brand-400">ON</span>
             </span>
           </Link>
 

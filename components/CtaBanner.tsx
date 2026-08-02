@@ -13,7 +13,7 @@ export default function CtaBanner() {
       />
       <div className="relative mx-auto max-w-[1400px] px-4 pb-20 pt-24 sm:px-6">
         <p className="text-xs font-extrabold uppercase tracking-[0.3em] text-brand-500">
-          Free Inspection · Free Maintenance · 25+ Years Warranty
+          Free Inspection · Free Estimate · 25+ Years Warranty
         </p>
         <h2 className="display mt-5 text-[clamp(2.5rem,6vw,5.5rem)] text-white">
           Your roof.

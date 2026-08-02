@@ -12,7 +12,7 @@ import BeforeAfterGallery from "./BeforeAfterGallery";
 const TEL = `tel:${PHONE.replace(/[^0-9+]/g, "")}`;
 const U = "/wp-content/uploads/2025/10";
 
-const BADGES = ["Free Inspection", "Free Maintenance", "25+ Years Warranty", "Licensed & Insured"];
+const BADGES = ["Free Inspection", "Free Estimate", "25+ Years Warranty", "Licensed & Insured"];
 
 const STATS = [
   { n: "2.5k", label: "Projects Completed Successfully" },
@@ -172,8 +172,8 @@ export default function Home() {
         <div className="absolute inset-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/img/hero-rooftop.jpg"
-            alt="Rooftop deck installation overlooking the Manhattan skyline"
+            src="/img/hero-brooklyn.jpg"
+            alt="Brooklyn Bridge and the Manhattan skyline, New York City"
             className="h-full w-full object-cover"
           />
           <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/40" />
@@ -400,8 +400,8 @@ export default function Home() {
             </h2>
             <div aria-hidden className="mt-6 h-1 w-16 bg-brand-600" />
             <p className="mt-7 max-w-2xl text-[15.5px] leading-7 text-stone-600">
-              Based in Brooklyn, our crews cover every borough plus Long Island and Northern New
-              Jersey &mdash; same licensed, insured team wherever the job is.
+              Based in Brooklyn, our crews cover every borough plus Long Island City &mdash; same
+              licensed, insured team wherever the job is.
             </p>
           </div>
 
@@ -426,6 +426,23 @@ export default function Home() {
                 </ul>
               </div>
             ))}
+
+            <a
+              href={TEL}
+              className="group flex flex-col justify-center bg-ink p-8 transition hover:bg-ink-soft"
+            >
+              <h3 className="display flex items-center gap-2.5 text-lg text-white">
+                <Pin />
+                Not Listed?
+              </h3>
+              <p className="mt-3 text-[13.5px] font-semibold leading-6 text-stone-400">
+                We likely still cover your area &mdash; call to confirm.
+              </p>
+              <span className="mt-5 inline-flex items-center gap-2 text-sm font-extrabold text-brand-500">
+                {PHONE}
+                <span aria-hidden className="transition group-hover:translate-x-1.5">→</span>
+              </span>
+            </a>
           </div>
         </div>
       </section>
@@ -510,9 +527,10 @@ export default function Home() {
           </div>
 
           <Lightbox
-            images={GALLERY_IMAGES}
+            images={GALLERY_IMAGES.slice(0, 6)}
             className="mt-14 grid grid-cols-2 gap-3 md:grid-cols-3"
             itemClassNames={["col-span-2 row-span-2 md:col-span-2 md:row-span-2"]}
+            aspect="aspect-square"
           />
         </div>
       </section>

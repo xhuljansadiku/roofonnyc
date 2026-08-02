@@ -142,7 +142,13 @@ function RenderWidget({ w, dark }: { w: Widget; dark?: boolean }) {
       return null;
     case "gallery":
       // Elementor gallery widget — imazhet origjinale s'u kapën në ekstraktim, përdor foto reale projektesh
-      return <Lightbox images={GALLERY_IMAGES} className="my-10 grid grid-cols-2 gap-3 md:grid-cols-3" />;
+      return (
+        <Lightbox
+          images={GALLERY_IMAGES}
+          className="my-10 grid grid-cols-2 gap-3 md:grid-cols-3"
+          aspect="aspect-square"
+        />
+      );
     case "icon-box":
     case "image-box": {
       if (!w.title && !w.description) return null;

@@ -23,8 +23,8 @@ export default function Footer({ services, locations }: { services: NavLink[]; l
                 height={109}
                 className="h-12 w-auto"
               />
-              <span className="display text-[26px] leading-none tracking-wide text-white">
-                ROOF <span className="text-brand-500">ON</span>
+              <span className="display text-[26px] leading-none tracking-wide text-brand-400">
+                ROOF <span className="text-brand-600">ON</span>
               </span>
             </div>
             <p className="mt-6 max-w-sm text-[15px] leading-7">

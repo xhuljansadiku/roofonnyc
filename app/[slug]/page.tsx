@@ -5,10 +5,16 @@ import { allPages, allPosts, getPageBySlug, getPostBySlug } from "@/lib/content"
 import PageTemplate from "@/components/PageTemplate";
 import PostTemplate from "@/components/PostTemplate";
 import { postExcerpt } from "@/components/PostCard";
+import About from "@/components/About";
 
 // Rrugët top-level: faqet e rrënjës (lokacione, about-us, thank-you, ...) + postimet e blogut.
 // blog/, services/, category/ kanë rrugë të veta statike; home shërbehet te "/".
 const RESERVED = new Set(["home", "blog", "services", "category"]);
+
+// Faqe top-level bespoke — shmangin pipeline-in gjenerik të Elementor widget-eve.
+const CUSTOM_BESPOKE: Record<string, () => React.JSX.Element> = {
+  "about-us": About,
+};
 
 export const dynamicParams = false;
 
@@ -39,6 +45,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function TopLevelPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   if (RESERVED.has(slug)) notFound();
+
+  const Custom = CUSTOM_BESPOKE[slug];
+  if (Custom) return <Custom />;
 
   const post = getPostBySlug(slug);
   if (post) return <PostTemplate post={post} />;
