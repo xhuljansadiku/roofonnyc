@@ -24,31 +24,31 @@ const STATS = [
 const SERVICES = [
   {
     title: "Maintenance & Repair",
-    text: "Even the smallest roof issue can blow up into a massive one if not solved. We offer professional roof repair and maintenance services to detect issues before they lead to significant problems and get them repaired immediately. From sealing tiny leaks to replacing blown-out sections, we ensure your roof is strong, secure, and reliable throughout the year.",
+    text: "A small leak left alone becomes a ceiling replacement. We catch soft spots, cracked flashing, and worn seals early, and fix them on the spot, from a single patch to a full section replacement.",
     img: `${U}/Rectangle-414.webp`,
     href: "/services/roof-inspections-maintenance/",
   },
   {
     title: "Terrace Roofing",
-    text: "Brooklyn NYC terraces are a joy—until water starts seeping in. We help homeowners keep their rooftop spaces dry, safe, and stylish with proper terrace roofing that actually works. Our team of roofing contractors ensures your terrace drains well, seals tight, and looks clean so you can relax up there without worrying about leaks.",
+    text: "Brooklyn terraces are a joy, until water starts seeping in. We build terrace roofing that actually drains, seals, and holds up through freeze-thaw winters, so you can use the space without watching the ceiling underneath it.",
     img: `${U}/Rectangle-413.webp`,
     href: "/services/rooftop-deck-installation/",
   },
   {
     title: "Foundation Waterproofing Services",
-    text: "Heavy rain and humidity can slowly eat away at your roof. Our waterproofing service creates a tight, protective layer that keeps water out for good. It's a simple step that makes a big difference—preventing leaks, mold, and damage while helping your roof handle whatever Brooklyn's weather brings.",
+    text: "Rain and humidity work into a roof slowly, then all at once. We seal it with a membrane rated for Brooklyn's freeze-thaw cycles, so water stops before it turns into a leak, mold, or a bigger repair.",
     img: `${U}/Group-38395.jpg`,
     href: "/services/waterproofing-services/",
   },
   {
     title: "Skylight & Hatches",
-    text: "Skylights add light and life to a home, but only when they're properly installed. We fit and seal skylights and roof hatches that stay watertight through every season. You get brighter rooms, better airflow, and peace of mind knowing that bad weather won't ruin your ceiling or comfort.",
+    text: "A skylight only pays off if it's sealed right. We fit and flash skylights and roof hatches that stay watertight through every season, so you get the extra light without a stain spreading across the ceiling below it.",
     img: `${U}/Rectangle-412.webp`,
     href: "/services/new-skylight-hatch-installation/",
   },
   {
     title: "Gutters & Metals",
-    text: "Well-fitted gutters and metalwork are most important for healthy roofs. We fit, repair, and patch gutters, downspouts, and flashing to ensure water drains freely and prevents structural damage. Our professionals focus on accurate fitting and long-lasting work, and your house is leak-free and protected from foundation issues.",
+    text: "Most roof failures start at a bad seam or a clogged gutter, not the roofing material itself. We fit, repair, and reseal gutters, downspouts, and flashing so water actually leaves the roof instead of pooling at the foundation.",
     img: `${U}/Group-38396.jpg`,
     href: "/services/gutters-metals-installation/",
   },
@@ -57,42 +57,42 @@ const SERVICES = [
 const REASONS: { title: string; text: string; icon: React.ReactNode }[] = [
   {
     title: "Accredited",
-    text: "Certified and trusted by industry standards.",
+    text: "Licensed with the NYC Department of Buildings, insured on every job we take on.",
     icon: (
       <path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
     ),
   },
   {
     title: "Customer Satisfaction",
-    text: "Your happiness is our top priority.",
+    text: "We walk the finished roof with you before we call the job done, not after.",
     icon: (
       <path d="M12 20s-7-4.35-9.3-8.9C1.2 7.9 3 5 6 5c1.9 0 3.3 1 4 2.3.7-1.3 2.1-2.3 4-2.3 3 0 4.8 2.9 3.3 6.1C19 15.65 12 20 12 20z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
     ),
   },
   {
     title: "Quality Material",
-    text: "Built to last with premium products.",
+    text: "GAF, Tremco, and Sika systems, not whatever's cheapest that week.",
     icon: (
       <path d="M12 3l8 3.6v5c0 5-3.4 8.4-8 9.4-4.6-1-8-4.4-8-9.4v-5L12 3z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
     ),
   },
   {
     title: "Quick Response",
-    text: "Fast service when you need it most.",
+    text: "Same-day callbacks, and crews on storm damage within hours.",
     icon: (
       <path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
     ),
   },
   {
     title: "Reliable Service",
-    text: "Consistent quality you can count on.",
+    text: "The same crew from the first inspection to the final nail.",
     icon: (
       <path d="M12 3l8 3.6v4.9c0 4.7-3.2 7.9-8 9-4.8-1.1-8-4.3-8-9V6.6L12 3zm-3.2 9.1l2.1 2.1L15.4 9.7" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
     ),
   },
   {
     title: "Trained Workers",
-    text: "Skilled experts for every project.",
+    text: "Roofers who've worked Brooklyn brownstones for years, not GCs moonlighting on roofs.",
     icon: (
       <path d="M4 21v-1a6 6 0 0112 0v1M10 12a4 4 0 100-8 4 4 0 000 8zm7 0a3.5 3.5 0 003.5-3.5M20 21v-1a5 5 0 00-3.3-4.7" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
     ),
@@ -100,16 +100,16 @@ const REASONS: { title: string; text: string; icon: React.ReactNode }[] = [
 ];
 
 const PROCESS = [
-  { n: "01", title: "Safety", icon: `${U}/Group-38390.png`, text: "We create a secure environment where everyone prioritizes their well-being and goes home safe." },
-  { n: "02", title: "Quality", icon: `${U}/Group-38391.png`, text: "We build with meticulous craftsmanship, ensuring projects stand the test of time." },
-  { n: "03", title: "Teamwork", icon: `${U}/Group-38392.png`, text: "We earn trust through honesty and ethical conduct in every interaction." },
-  { n: "04", title: "Sustainability", icon: `${U}/Group-38393.png`, text: "We minimize our construction footprint and embrace eco-friendly practices for a greener future." },
+  { n: "01", title: "Safety", icon: `${U}/Group-38390.png`, text: "Harnesses, tie-offs, and trained crews on every roof. No shortcuts, no exceptions." },
+  { n: "02", title: "Quality", icon: `${U}/Group-38391.png`, text: "Every layer gets inspected before the next one goes down, so nothing gets sealed over a mistake." },
+  { n: "03", title: "Teamwork", icon: `${U}/Group-38392.png`, text: "One crew lead runs your job start to finish. No handoffs, no confusion about who's in charge." },
+  { n: "04", title: "Sustainability", icon: `${U}/Group-38393.png`, text: "Reflective membranes and recyclable materials that cut your energy bill along with our footprint." },
 ];
 
 const FAQ = [
   {
     q: "How often should I check my Brooklyn roof?",
-    a: "You should have your Brooklyn roof inspected twice a year—once prior to winter and again prior to summer. Brooklyn's weather fluctuations can lead to underlying damage, and regular inspections catch minor issues before they become expensive roof repairs or replacements.",
+    a: "You should have your Brooklyn roof inspected twice a year: once prior to winter and again prior to summer. Brooklyn's weather fluctuations can lead to underlying damage, and regular inspections catch minor issues before they become expensive roof repairs or replacements.",
   },
   {
     q: "What roofing material bests suits NYC weather?",
@@ -182,7 +182,7 @@ export default function Home() {
 
         <div className="relative mx-auto flex max-w-[1400px] min-w-0 flex-col justify-end px-4 pb-16 pt-36 sm:px-6 lg:min-h-[92vh] lg:pb-24 lg:pt-48">
           <div className="reveal min-w-0 max-w-2xl">
-            <Kicker text="Roof On — NYC Roofing & Construction Experts" />
+            <Kicker text="Roof On, NYC Roofing & Construction Experts" />
             <h1 className="display mt-5 break-words text-[clamp(1.6rem,6vw,5.25rem)] text-white">
               Best Quality Roofing
               <br />
@@ -269,10 +269,10 @@ export default function Home() {
               NYC Roofing &amp; Construction Experts steps in.
             </p>
             <p className="mt-5 max-w-xl text-[16px] leading-8 text-stone-600">
-              We&rsquo;ve proudly helped hundreds of homeowners with reliable, weather-resistant, and
-              energy-efficient roofing solutions in Brooklyn, NY. Our certified contractors provide
-              thorough roof inspections, pinpoint issues before they escalate, and use premium-grade
-              materials.
+              We&rsquo;ve repaired and replaced roofs for hundreds of homeowners across Brooklyn &mdash;
+              from single shingle patches to full tear-offs. Every job starts with a real walk of the
+              roof, not a drive-by estimate, using the same premium-grade materials whether it&rsquo;s a
+              quick repair or a full replacement.
             </p>
             <a
               href={TEL}
@@ -347,9 +347,9 @@ export default function Home() {
                   </span>
                   <h3 className="display mt-3 text-3xl text-white sm:text-4xl">All Types of Roofing</h3>
                   <p className="mt-4 max-w-md text-[15px] leading-7 text-stone-400">
-                    Every roof in Brooklyn, NYC &amp; its neighbourhood tells a different story, and
-                    we&rsquo;ve worked on them all. Whether it&rsquo;s a classic brownstone or a modern
-                    home, we install and repair roofs built to last through tough city weather.
+                    Brownstone, rowhouse, or new-construction flat roof &mdash; we&rsquo;ve installed and
+                    repaired all of them across Brooklyn and the boroughs, built to hold up through NYC
+                    weather.
                   </p>
                   <span className="mt-6 flex items-center gap-2.5 text-sm font-extrabold uppercase tracking-[0.1em] text-white">
                     View All Services
@@ -481,13 +481,10 @@ export default function Home() {
                 Licensed, Insured &amp; Certified Roofers
               </h3>
               <p className="mt-5 max-w-3xl text-[15px] leading-7 text-stone-400">
-                When you hire Roof ON &ndash; NYC Roofing &amp; Construction Experts, you&rsquo;re
-                trusting a team of real roofers who&rsquo;ve spent years working on homes just like
-                yours. Each and every one of our crew members is licensed, insured, and trained to do
-                roofing the correct way &mdash; safely, efficiently, and with care for your property.
-                Our team follows clean, careful work practices from start to finish &mdash; covering
-                surrounding areas, daily removal of debris, and keeping you informed on what&rsquo;s
-                being done at each phase.
+                When you hire Roof ON, you&rsquo;re trusting a crew that&rsquo;s worked on homes just
+                like yours for years &mdash; every member licensed, insured, and trained to do it right.
+                We cover surrounding areas before we start, clear debris daily, and tell you what&rsquo;s
+                happening at each phase instead of leaving you guessing.
               </p>
             </div>
             <div className="flex shrink-0 flex-col items-start gap-4 sm:items-end">

@@ -1,10 +1,10 @@
-// Konstante qendrore të sitit — burimi i vetëm i së vërtetës
+// Konstante qendrore të sitit  burimi i vetëm i së vërtetës
 export const SITE_URL = "https://roofonnyc.com";
 export const SITE_NAME = "Roof On";
 export const PHONE = "(929) 720-4223";
 export const GTM_ID = "GTM-NN9KXN54";
 
-// GoHighLevel — formulari ekzistues i sitit të vjetër (iframe embed)
+// GoHighLevel  formulari ekzistues i sitit të vjetër (iframe embed)
 export const GHL_FORM_ID = "tPiWvLZuucyZkRf6jX9M";
 export const GHL_FORM_URL = `https://api.leadconnectorhq.com/widget/form/${GHL_FORM_ID}`;
 export const GHL_EMBED_SCRIPT = "https://link.msgsndr.com/js/form_embed.js";

@@ -139,7 +139,7 @@ export default function QuoteForm() {
       {status === "unconfigured" && (
         <p className="mt-5 border-l-4 border-brand-600 bg-brand-50 px-4 py-3 text-sm font-bold text-brand-800">
           Online form is being set up. Please call or text us at{" "}
-          <a href={`tel:${PHONE.replace(/[^0-9+]/g, "")}`} className="underline">{PHONE}</a> — we answer fast.
+          <a href={`tel:${PHONE.replace(/[^0-9+]/g, "")}`} className="underline">{PHONE}</a>, we answer fast.
         </p>
       )}
     </form>

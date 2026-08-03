@@ -67,7 +67,7 @@ export default function ServiceTemplate({ config, breadcrumb }: { config: Servic
 
   return (
     <>
-      {/* ============ HERO — foto reale, full-bleed ============ */}
+      {/* ============ HERO  foto reale, full-bleed ============ */}
       <section className="relative overflow-hidden bg-ink text-white">
         <div className="absolute inset-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}

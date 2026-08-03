@@ -1,4 +1,4 @@
-// Zonat e mbulimit reale (18 faqe lokacioni) të grupuara sipas rajonit — shih content/pages/*-ny.json
+// Zonat e mbulimit reale (18 faqe lokacioni) të grupuara sipas rajonit  shih content/pages/*-ny.json
 export const REGIONS: { name: string; areas: { label: string; href: string }[] }[] = [
   { name: "Brooklyn", areas: [{ label: "Brooklyn (HQ)", href: "/contact-us/" }] },
   {

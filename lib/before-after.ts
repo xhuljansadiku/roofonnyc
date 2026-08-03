@@ -1,4 +1,4 @@
-// Foto reale before/after nga puna e Roof On — dërguar nga klienti, tashmë me etiketa Before/After të pjekura në imazh.
+// Foto reale before/after nga puna e Roof On  dërguar nga klienti, tashmë me etiketa Before/After të pjekura në imazh.
 // 6 të parat janë kuruar për impakt vizual (shingle repair, flat roof me skyline, skylight, brownstone,
 // dy transformime deck-i); pjesa tjetër shfaqet pas "Show More".
 const CURATED_IDS = [2, 10, 17, 34, 6, 27];
@@ -18,6 +18,6 @@ export const BEFORE_AFTER_CURATED_COUNT = CURATED_IDS.length;
 export const BEFORE_AFTER_IMAGES: { src: string; alt: string }[] = [...CURATED_IDS, ...REST_IDS].map((id) => ({
   src: `/img/before-after/${id}.webp`,
   alt: LABELS[id]
-    ? `${LABELS[id]} — Roof On, Brooklyn NY, before and after`
-    : `Real Roof On roofing project, before and after — Brooklyn, NY`,
+    ? `${LABELS[id]}  Roof On, Brooklyn NY, before and after`
+    : `Real Roof On roofing project, before and after  Brooklyn, NY`,
 }));

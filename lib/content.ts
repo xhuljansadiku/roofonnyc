@@ -62,12 +62,12 @@ export function localizeUrl(url: string | undefined): string | undefined {
   return url.replace(`${SITE_URL}/wp-content`, "/wp-content");
 }
 
-/** Dekodon entitetet HTML për tekst të thjeshtë (jo HTML) — WP i ruante titujt me &amp;, &#8217; etj. */
+/** Dekodon entitetet HTML për tekst të thjeshtë (jo HTML)  WP i ruante titujt me &amp;, &#8217; etj. */
 const ENTITIES: Record<string, string> = {
   "&amp;": "&",
   "&#038;": "&",
   "&#8211;": "–",
-  "&#8212;": "—",
+  "&#8212;": "",
   "&#8216;": "'",
   "&#8217;": "'",
   "&#8220;": "“",

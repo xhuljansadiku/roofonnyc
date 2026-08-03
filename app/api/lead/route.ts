@@ -25,7 +25,7 @@ export async function POST(req: Request) {
 
   const webhook = process.env.GHL_LEAD_WEBHOOK_URL;
   if (!webhook) {
-    console.error("[lead] GHL_LEAD_WEBHOOK_URL mungon — lead i papërcjellë:", JSON.stringify(data));
+    console.error("[lead] GHL_LEAD_WEBHOOK_URL mungon  lead i papërcjellë:", JSON.stringify(data));
     return NextResponse.json({ ok: false, error: "not-configured" }, { status: 503 });
   }
 

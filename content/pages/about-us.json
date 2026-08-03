@@ -45,7 +45,7 @@
     },
     {
       "widget": "text-editor",
-      "html": "<p>Every Brooklyn home has a story—and at <a href=\"https://roofonnyc.com/\" target=\"_blank\" rel=\"noopener\">Roof On NYC</a>, we’re proud to help protect it. What began as a small team with a passion for honest work has grown into a trusted name known for reliability, craftsmanship, and care. We take pride in doing things right the first time, combining years of experience with modern techniques to deliver results that last.</p><p>Our team shares one mission: to protect what matters most to our clients by offering dependable service, clear communication, and genuine dedication to excellence. Every roof we build or repair reflects our values—honesty, skill, and commitment to customer satisfaction.</p>"
+      "html": "<p>Every Brooklyn home has a storyand at <a href=\"https://roofonnyc.com/\" target=\"_blank\" rel=\"noopener\">Roof On NYC</a>, we’re proud to help protect it. What began as a small team with a passion for honest work has grown into a trusted name known for reliability, craftsmanship, and care. We take pride in doing things right the first time, combining years of experience with modern techniques to deliver results that last.</p><p>Our team shares one mission: to protect what matters most to our clients by offering dependable service, clear communication, and genuine dedication to excellence. Every roof we build or repair reflects our valueshonesty, skill, and commitment to customer satisfaction.</p>"
     },
     {
       "widget": "button",
@@ -81,7 +81,7 @@
     },
     {
       "widget": "text-editor",
-      "html": "<p>When a roof problem hits, you want it handled fast and done right. That’s why our process keeps things simple, honest, and efficient—from the first inspection to the final fix.</p>"
+      "html": "<p>When a roof problem hits, you want it handled fast and done right. That’s why our process keeps things simple, honest, and efficientfrom the first inspection to the final fix.</p>"
     },
     {
       "widget": "image",
@@ -171,7 +171,7 @@
     },
     {
       "widget": "heading",
-      "text": "Let's Keep Your Home Safe, Dry, and Worry-Free—Together!\n",
+      "text": "Let's Keep Your Home Safe, Dry, and Worry-FreeTogether!\n",
       "tag": "h4"
     },
     {

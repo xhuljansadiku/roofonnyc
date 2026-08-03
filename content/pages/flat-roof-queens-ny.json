@@ -49,7 +49,7 @@
     },
     {
       "widget": "text-editor",
-      "html": "<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">A flat roof is a low-slope roofing system (typically 0–3 degrees of pitch) commonly found on commercial buildings, warehouses, industrial facilities, and modern residential multi-unit properties throughout Queens and NYC. Unlike pitched residential roofs with shingles, flat roofs use continuous membrane systems that create a unified waterproof barrier across the entire roof surface.</p>"
+      "html": "<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">A flat roof is a low-slope roofing system (typically 0-3 degrees of pitch) commonly found on commercial buildings, warehouses, industrial facilities, and modern residential multi-unit properties throughout Queens and NYC. Unlike pitched residential roofs with shingles, flat roofs use continuous membrane systems that create a unified waterproof barrier across the entire roof surface.</p>"
     },
     {
       "widget": "button",
@@ -63,12 +63,12 @@
     },
     {
       "widget": "heading",
-      "text": "Flat Roof Leak Detection & Repair – Fast Diagnosis, Permanent Solutions",
+      "text": "Flat Roof Leak Detection & Repair: Fast Diagnosis, Permanent Solutions",
       "tag": "h2"
     },
     {
       "widget": "text-editor",
-      "html": "<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Flat roofs are inherently more susceptible to water infiltration than pitched roofs because water doesn't naturally shed—it pools. If drainage is inadequate, blocked, or improperly sloped, water sits on the membrane, seeping through microscopic cracks, punctures, or failed seams. In Queens' humid climate with frequent rain and rapid temperature changes, this creates ideal conditions for accelerated membrane degradation and leak development.</p>"
+      "html": "<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Flat roofs are inherently more susceptible to water infiltration than pitched roofs because water doesn't naturally shed. It pools. If drainage is inadequate, blocked, or improperly sloped, water sits on the membrane, seeping through microscopic cracks, punctures, or failed seams. In Queens' humid climate with frequent rain and rapid temperature changes, this creates ideal conditions for accelerated membrane degradation and leak development.</p>"
     },
     {
       "widget": "button",
@@ -96,27 +96,27 @@
     },
     {
       "widget": "text-editor",
-      "html": "<p><strong>Thorough Leak Detection</strong> – We use multiple diagnostic methods to confirm the leak source before recommending repair scope.</p>"
+      "html": "<p><strong>Thorough Leak Detection</strong>: We use multiple diagnostic methods to confirm the leak source before recommending repair scope.</p>"
     },
     {
       "widget": "text-editor",
-      "html": "<p><strong>Damage Assessment</strong> – We evaluate the extent of deterioration and calculate whether spot repair, section overlay, or full replacement is most cost-effective.</p>"
+      "html": "<p><strong>Damage Assessment</strong>: We evaluate the extent of deterioration and calculate whether spot repair, section overlay, or full replacement is most cost-effective.</p>"
     },
     {
       "widget": "text-editor",
-      "html": "<p><strong>Substrate Preparation</strong> – We remove the damaged membrane section, clean and dry the substrate thoroughly, and inspect for underlying structural issues.</p>"
+      "html": "<p><strong>Substrate Preparation</strong>: We remove the damaged membrane section, clean and dry the substrate thoroughly, and inspect for underlying structural issues.</p>"
     },
     {
       "widget": "text-editor",
-      "html": "<p><strong>Repair Execution</strong> – Using manufacturer-approved methods, we patch or overlay the compromised area with compatible material, ensuring proper seam fusion or adhesion.</p>"
+      "html": "<p><strong>Repair Execution</strong>: Using manufacturer-approved methods, we patch or overlay the compromised area with compatible material, ensuring proper seam fusion or adhesion.</p>"
     },
     {
       "widget": "text-editor",
-      "html": "<p><strong>Quality Verification</strong> – We perform pressure testing and thermal imaging to confirm the repair is effective.</p>"
+      "html": "<p><strong>Quality Verification</strong>: We perform pressure testing and thermal imaging to confirm the repair is effective.</p>"
     },
     {
       "widget": "text-editor",
-      "html": "<p><strong>Warranty &amp; Documentation</strong> – We provide written repair warranty (typically 5–10 years on labor) and maintenance recommendations.</p>"
+      "html": "<p><strong>Warranty &amp; Documentation</strong>: We provide written repair warranty (typically 5-10 years on labor) and maintenance recommendations.</p>"
     },
     {
       "widget": "image",
@@ -189,7 +189,7 @@
     },
     {
       "widget": "text-editor",
-      "html": "<p>Yes. We provide 24/7 emergency roofing throughout Astoria, including Ditmars, Steinway, Old Astoria, and areas near Astoria Park. Our team can typically arrive within 30–60 minutes depending on conditions.</p>"
+      "html": "<p>Yes. We provide 24/7 emergency roofing throughout Astoria, including Ditmars, Steinway, Old Astoria, and areas near Astoria Park. Our team can typically arrive within 30-60 minutes depending on conditions.</p>"
     },
     {
       "widget": "text-editor",
@@ -201,7 +201,7 @@
     },
     {
       "widget": "text-editor",
-      "html": "<p>We recommend professional flat roof maintenance twice per year—typically spring and fall. Maintenance includes, clearing drains, inspecting seams, checking flashing, removing debris.</p>"
+      "html": "<p>We recommend professional flat roof maintenance twice per year, typically spring and fall. Maintenance includes, clearing drains, inspecting seams, checking flashing, removing debris.</p>"
     },
     {
       "widget": "google_maps",

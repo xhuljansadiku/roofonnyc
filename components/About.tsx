@@ -17,28 +17,28 @@ const STATS = [
 const VALUES = [
   {
     title: "Excellence",
-    text: "We deliver top-quality roofing craftsmanship built to handle Brooklyn's toughest weather conditions.",
+    text: "GAF, Tremco, and Sika systems installed the way the manufacturer actually specs them.",
     icon: (
       <path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 8.7l5.4-.8L12 3z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
     ),
   },
   {
     title: "Transparency",
-    text: "You'll always know what's happening, with clear pricing, honest updates, and zero hidden costs.",
+    text: "One written quote, no change orders sprung on you halfway through the job.",
     icon: (
       <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z M12 15a3 3 0 100-6 3 3 0 000 6z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
     ),
   },
   {
     title: "Teamwork",
-    text: "Every project succeeds through open communication, shared goals, and genuine collaboration.",
+    text: "One crew lead owns your job from the first inspection to the final walkthrough.",
     icon: (
       <path d="M8 12a3.5 3.5 0 100-7 3.5 3.5 0 000 7zm8 0a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM2 21v-1a5 5 0 015-5h2a5 5 0 015 5v1M13 15h2a5 5 0 015 5v1" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
     ),
   },
   {
     title: "Sustainability",
-    text: "We use environmentally friendly products and energy-saving solutions that protect your property and the planet.",
+    text: "Reflective membranes and recyclable materials that lower your energy bill, not just ours.",
     icon: (
       <path d="M12 22s8-4.4 8-12.4V5l-8-3-8 3v4.6C4 17.6 12 22 12 22zM8 12s1-4 6-4" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
     ),
@@ -151,16 +151,14 @@ export default function About() {
             </h2>
             <div aria-hidden className="mt-6 h-1 w-16 bg-brand-600" />
             <p className="mt-7 max-w-xl text-[16px] leading-8 text-stone-600">
-              What began as a small team with a passion for honest work has grown into a trusted name
-              known for reliability, craftsmanship, and care. We take pride in doing things right the
-              first time, combining years of experience with modern techniques to deliver results that
-              last.
+              Roof On is a licensed, family-owned roofing and waterproofing company based in Brooklyn.
+              No call center, no rotating subcontractors &mdash; when you call, you&rsquo;re talking to
+              the company that&rsquo;s actually doing the work on your roof.
             </p>
             <p className="mt-5 max-w-xl text-[16px] leading-8 text-stone-600">
-              Our team shares one mission: to protect what matters most to our clients by offering
-              dependable service, clear communication, and genuine dedication to excellence. Every roof
-              we build or repair reflects our values &mdash; honesty, skill, and commitment to customer
-              satisfaction.
+              We run every job the same way: one clear quote, one crew lead who sees it through start to
+              finish, and materials that don&rsquo;t get quietly swapped out to save a dollar. That
+              consistency is the whole reputation.
             </p>
             <a
               href={TEL}
@@ -216,10 +214,9 @@ export default function About() {
                 Licensed, Insured &amp; Certified Roofers
               </h3>
               <p className="mt-5 max-w-3xl text-[15px] leading-7 text-stone-400">
-                When you hire Roof On, you&rsquo;re trusting a team of real roofers who&rsquo;ve spent
-                years working on homes just like yours. Every crew member is licensed, insured, and
-                trained to do roofing the correct way &mdash; safely, efficiently, and with care for your
-                property, from the first inspection to the final walkthrough.
+                When you hire Roof On, you&rsquo;re trusting a crew that&rsquo;s worked on homes just
+                like yours for years &mdash; every member licensed, insured, and trained to do it right,
+                from the first inspection to the final walkthrough.
               </p>
             </div>
             <div className="flex shrink-0 flex-col items-start gap-4 sm:items-end">
@@ -257,10 +254,9 @@ export default function About() {
             </h2>
             <div aria-hidden className="mt-6 h-1 w-16 bg-brand-600" />
             <p className="mt-6 text-[15.5px] leading-7 text-stone-600">
-              Your house deserves the attention of professionals who prioritize quality and integrity.
-              Whether it&rsquo;s time for a roof check, repair, or full replacement, Roof On keeps the
-              process transparent and hassle-free from beginning to end &mdash; call now or schedule your
-              free estimate below.
+              Roof check, repair, or full replacement &mdash; Roof On keeps the process straightforward
+              from the first call to the final walkthrough. Call now or schedule your free estimate
+              below.
             </p>
           </div>
           <GhlForm />

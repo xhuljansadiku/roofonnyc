@@ -11,7 +11,7 @@
   --font-sans: var(--font-manrope);
   --font-display: var(--font-anton);
 
-  /* Brandi Roof On — nxjerrë me pixel-sampling nga vetë logo */
+  /* Brandi Roof On  nxjerrë me pixel-sampling nga vetë logo */
   --color-brand-50: #fbeceb;
   --color-brand-100: #f6d2d0;
   --color-brand-200: #eca8a4;
@@ -22,11 +22,11 @@
   --color-brand-800: #690b0c;
   --color-brand-900: #450706;
 
-  /* Ember — pika më e ndritshme e gradientit të "R"-së në logo; vetëm theks/hover */
+  /* Ember  pika më e ndritshme e gradientit të "R"-së në logo; vetëm theks/hover */
   --color-ember: #e8383a;
   --color-ember-hi: #ff5a52;
 
-  /* Amber — theks urgjence (24/7, sticky CTA), i ndarë qëllimisht nga e kuqja e brandit */
+  /* Amber  theks urgjence (24/7, sticky CTA), i ndarë qëllimisht nga e kuqja e brandit */
   --color-amber: #f26522;
   --color-amber-hi: #ff8142;
   --color-amber-ink: #3a1b04;
@@ -54,7 +54,7 @@ body {
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
 }
 
-/* Hapësirë poshtë për shiritin fiks mobile (StickyMobileBar) — vetëm nën sm */
+/* Hapësirë poshtë për shiritin fiks mobile (StickyMobileBar)  vetëm nën sm */
 @media (max-width: 639px) {
   body {
     padding-bottom: calc(64px + env(safe-area-inset-bottom));
@@ -66,7 +66,7 @@ body {
   color: #fff;
 }
 
-/* ============ TIPOGRAFIA DISPLAY (Anton — billboard industrial) ============ */
+/* ============ TIPOGRAFIA DISPLAY (Anton  billboard industrial) ============ */
 .display {
   font-family: var(--font-anton), Impact, sans-serif;
   font-weight: 400;
@@ -75,7 +75,7 @@ body {
   line-height: 0.96;
 }
 
-/* Tekst me outline — për fjalë theksi gjigante */
+/* Tekst me outline  për fjalë theksi gjigante */
 .text-outline {
   -webkit-text-stroke: 2px rgba(255, 255, 255, 0.22);
   color: transparent;

@@ -78,7 +78,7 @@ export default function Footer({ services, locations }: { services: NavLink[]; l
 
       <div className="relative border-t border-white/[0.07]">
         <div className="mx-auto flex max-w-[1400px] flex-col items-center justify-between gap-2 px-4 py-6 text-[11px] font-extrabold uppercase tracking-[0.18em] text-stone-600 sm:flex-row sm:px-6">
-          <span>© {new Date().getFullYear()} {SITE_NAME} — NYC Roofing &amp; Waterproofing Experts</span>
+          <span>© {new Date().getFullYear()} {SITE_NAME}, NYC Roofing &amp; Waterproofing Experts</span>
           <span>Licensed &amp; Insured · Free Inspection · 25+ Yrs Warranty</span>
         </div>
       </div>

@@ -4,7 +4,7 @@ import Home from "@/components/Home";
 
 export const metadata: Metadata = pageMetadata("/");
 
-// Front page-i i WP-së ishte faqja "home", e servirur si "/" — dizajn bespoke, jo auto-widget
+// Front page-i i WP-së ishte faqja "home", e servirur si "/"  dizajn bespoke, jo auto-widget
 export default function Page() {
   return <Home />;
 }

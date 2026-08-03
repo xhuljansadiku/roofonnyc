@@ -14,7 +14,7 @@ const BADGES = ["Free Inspection", "Free Estimate", "25+ Years Warranty", "Licen
 const SERVICES = [
   {
     title: "Professional Flat Roof Installation",
-    text: "Precise surface preparation, slope design, and insulation setup before applying the roofing membrane — sealed and welded for a smooth, watertight surface that resists leaks and heat damage for years.",
+    text: "Precise surface preparation, slope design, and insulation setup before applying the roofing membrane, sealed and welded for a smooth, watertight surface that resists leaks and heat damage for years.",
     points: ["Proper slope design", "Heat-welded seams", "Full waterproof sealing"],
     icon: (
       <path d="M4 21V10l8-6 8 6v11M4 21h16M9 21v-6h6v6" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
@@ -22,7 +22,7 @@ const SERVICES = [
   },
   {
     title: "Flat Roof Repair & Restoration",
-    text: "We locate leaks, damaged seams, or worn areas and fix them with reinforced membranes and sealing compounds — strengthening your existing roof without a full rebuild.",
+    text: "We locate leaks, damaged seams, or worn areas and fix them with reinforced membranes and sealing compounds, strengthening your existing roof without a full rebuild.",
     points: ["Leak tracing and sealing", "Surface re-coating", "Structural reinforcement"],
     icon: (
       <path d="M11 3L4 14h6l-1 8 9-12h-6l1-8z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
@@ -49,7 +49,7 @@ const SERVICES = [
 const REASONS = [
   { title: "Licensed, Certified & Insured", text: "Years of experience in residential and commercial roofing work." },
   { title: "Local NYC Expertise", text: "We know how to navigate NYC weather patterns, architecture, and building codes." },
-  { title: "Premium Materials", text: "Top brands — GAF, Firestone, Duro-Last, Carlisle, and Johns Manville." },
+  { title: "Premium Materials", text: "Top brands: GAF, Firestone, Duro-Last, Carlisle, and Johns Manville." },
   { title: "Transparent Pricing", text: "Upfront quotes with no hidden charges." },
   { title: "Precise Project Management", text: "On-time completion with clean, safe worksites." },
   { title: "Eco-Friendly Systems", text: "Energy-efficient materials designed to lower your energy bills." },
@@ -75,7 +75,7 @@ const FAQ = [
   },
   {
     q: "Can flat roof services make my home more energy-efficient?",
-    a: "Indeed. Contemporary flat roofing employs reflective membranes and improved insulation, minimizing heat intake during the summer and maintaining warmer interiors in winter, thus lowering energy bills.",
+    a: "Yes, modern flat roofing systems use reflective membranes and better insulation to keep heat out in summer and in during winter, which shows up directly on your energy bills.",
   },
 ];
 
@@ -108,7 +108,7 @@ export default function FlatRoofPage() {
 
   return (
     <>
-      {/* ============ HERO — foto reale, full-bleed ============ */}
+      {/* ============ HERO  foto reale, full-bleed ============ */}
       <section className="relative overflow-hidden bg-ink text-white">
         <div className="absolute inset-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -131,7 +131,7 @@ export default function FlatRoofPage() {
           </nav>
 
           <div className="reveal min-w-0 max-w-2xl">
-            <Kicker text="Flat Roof Specialists — Brooklyn, NY" />
+            <Kicker text="Flat Roof Specialists, Brooklyn, NY" />
             <h1 className="display mt-5 break-words text-[clamp(1.7rem,5.5vw,4.75rem)] text-white">
               Flat Roof Installation
               <br />
@@ -191,13 +191,13 @@ export default function FlatRoofPage() {
             <p className="mt-7 max-w-xl text-[16px] leading-8 text-stone-600">
               Flat roofs are a staple of Brooklyn architecture. However, they demand specialized care to
               stay leak-free and energy-efficient. A poorly installed flat roof can start leaking in a
-              year — you don&rsquo;t want water pooling after heavy rainfall or stains creeping across
+              year, and you don&rsquo;t want water pooling after heavy rainfall or stains creeping across
               your ceiling when the snow starts to melt.
             </p>
             <p className="mt-5 max-w-xl text-[16px] leading-8 text-stone-600">
               Roof On&rsquo;s flat roof services in Brooklyn are built around the real problems property
               owners face in this city. We&rsquo;re certified, licensed, and insured contractors
-              who&rsquo;ve repaired, restored, and replaced hundreds of flat roofs across Brooklyn — from
+              who&rsquo;ve repaired, restored, and replaced hundreds of flat roofs across Brooklyn, from
               small brownstones in Park Slope to large commercial buildings near Downtown.
             </p>
             <a
@@ -221,7 +221,7 @@ export default function FlatRoofPage() {
             </h2>
             <div aria-hidden className="mt-6 h-1 w-16 bg-brand-600" />
             <p className="mt-7 max-w-2xl text-[15.5px] leading-7 text-stone-600">
-              From installation to repair and maintenance, we handle everything your flat roof needs —
+              From installation to repair and maintenance, we handle everything your flat roof needs,
               every service designed to make your roof safer, stronger, and longer lasting.
             </p>
           </div>

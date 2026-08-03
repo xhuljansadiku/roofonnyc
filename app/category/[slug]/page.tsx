@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!cat) return {};
   return {
     title: { absolute: `${cat.name} Archives | Roof On` },
-    description: `Articles about ${cat.name.toLowerCase()} from Roof On — NYC roofing & waterproofing experts.`,
+    description: `Articles about ${cat.name.toLowerCase()} from Roof On, NYC roofing & waterproofing experts.`,
     alternates: { canonical: `${SITE_URL}/category/${slug}/` },
   };
 }

@@ -6,9 +6,9 @@ import PostCard from "@/components/PostCard";
 import CtaBanner from "@/components/CtaBanner";
 
 export const metadata: Metadata = pageMetadata("/blog/", {
-  title: { absolute: "Roofing Blog | Roof On — NYC Roofing & Waterproofing Experts" },
+  title: { absolute: "Roofing Blog | Roof On, NYC Roofing & Waterproofing Experts" },
   description:
-    "Roofing tips, guides and news from Roof On — licensed NYC roofing contractors. Flat roofs, shingles, waterproofing, maintenance and more.",
+    "Roofing tips, guides and news from Roof On, licensed NYC roofing contractors. Flat roofs, shingles, waterproofing, maintenance and more.",
 });
 
 export default function BlogPage() {

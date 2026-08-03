@@ -18,7 +18,7 @@ export default function Header({ services }: { services: NavLink[] }) {
       {/* Shiriti i besimit */}
       <div className="border-b border-white/[0.07]">
         <div className="mx-auto flex h-9 max-w-[1400px] items-center justify-between px-4 text-[10.5px] font-extrabold uppercase tracking-[0.22em] text-stone-500 sm:px-6">
-          <span className="hidden sm:block">Licensed &amp; Insured — NYC Roofing Contractor</span>
+          <span className="hidden sm:block">Licensed &amp; Insured, NYC Roofing Contractor</span>
           <span className="sm:hidden">Licensed &amp; Insured</span>
           <div className="flex items-center gap-6">
             <span className="hidden md:block">Free Inspection · 25+ Yrs Warranty</span>
@@ -36,7 +36,7 @@ export default function Header({ services }: { services: NavLink[] }) {
         <div className="mx-auto flex h-[74px] max-w-[1400px] items-center justify-between gap-6 px-4 sm:px-6">
           <Link
             href="/"
-            aria-label="Roof On — Home"
+            aria-label="Roof On, Home"
             onClick={() => setOpen(false)}
             className="group flex shrink-0 items-center gap-2.5"
           >

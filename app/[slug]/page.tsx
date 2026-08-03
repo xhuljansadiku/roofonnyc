@@ -11,7 +11,7 @@ import About from "@/components/About";
 // blog/, services/, category/ kanë rrugë të veta statike; home shërbehet te "/".
 const RESERVED = new Set(["home", "blog", "services", "category"]);
 
-// Faqe top-level bespoke — shmangin pipeline-in gjenerik të Elementor widget-eve.
+// Faqe top-level bespoke  shmangin pipeline-in gjenerik të Elementor widget-eve.
 const CUSTOM_BESPOKE: Record<string, () => React.JSX.Element> = {
   "about-us": About,
 };

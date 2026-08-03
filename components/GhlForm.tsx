@@ -22,7 +22,7 @@ export default function GhlForm() {
             Get your <span className="text-brand-500">free quote</span>
           </h3>
           <p className="mt-5 max-w-sm text-[15px] leading-7 text-stone-400">
-            Tell us about your roof — we&apos;ll get back to you fast with a free inspection and a
+            Tell us about your roof, we&apos;ll get back to you fast with a free inspection and a
             clear, honest estimate.
           </p>
           <ul className="mt-7 space-y-3">

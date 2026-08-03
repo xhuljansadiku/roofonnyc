@@ -37,7 +37,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${manrope.variable} ${anton.variable} h-full antialiased`}>
       <head>
-        {/* Google Tag Manager — container-i ekzistues i sitit të vjetër */}
+        {/* Google Tag Manager  container-i ekzistues i sitit të vjetër */}
         <Script id="gtm" strategy="afterInteractive">
           {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
