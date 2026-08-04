@@ -36,7 +36,7 @@ function readAll(): Record<string, { src: string; alt: string }[]> {
       .sort();
     out[slug] = files.map((f, i) => ({
       src: encodeURI(`/img/${folder}/${f}`),
-      alt: `${label} project ${i + 1} — Roof On, Brooklyn NY`,
+      alt: `${label} project ${i + 1}, Roof On, Brooklyn NY`,
     }));
   }
   return out;

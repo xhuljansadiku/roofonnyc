@@ -100,7 +100,7 @@ export default function About() {
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-8 text-stone-300">
               A licensed, family-owned roofing &amp; waterproofing company serving Brooklyn and all of
-              NYC &mdash; built on honest work, real craftsmanship, and roofs that last.
+              NYC, built on honest work, real craftsmanship, and roofs that last.
             </p>
 
             <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-3">
@@ -152,7 +152,7 @@ export default function About() {
             <div aria-hidden className="mt-6 h-1 w-16 bg-brand-600" />
             <p className="mt-7 max-w-xl text-[16px] leading-8 text-stone-600">
               Roof On is a licensed, family-owned roofing and waterproofing company based in Brooklyn.
-              No call center, no rotating subcontractors &mdash; when you call, you&rsquo;re talking to
+              No call center, no rotating subcontractors. When you call, you&rsquo;re talking to
               the company that&rsquo;s actually doing the work on your roof.
             </p>
             <p className="mt-5 max-w-xl text-[16px] leading-8 text-stone-600">
@@ -215,7 +215,7 @@ export default function About() {
               </h3>
               <p className="mt-5 max-w-3xl text-[15px] leading-7 text-stone-400">
                 When you hire Roof On, you&rsquo;re trusting a crew that&rsquo;s worked on homes just
-                like yours for years &mdash; every member licensed, insured, and trained to do it right,
+                like yours for years, every member licensed, insured, and trained to do it right,
                 from the first inspection to the final walkthrough.
               </p>
             </div>
@@ -254,7 +254,7 @@ export default function About() {
             </h2>
             <div aria-hidden className="mt-6 h-1 w-16 bg-brand-600" />
             <p className="mt-6 text-[15.5px] leading-7 text-stone-600">
-              Roof check, repair, or full replacement &mdash; Roof On keeps the process straightforward
+              Roof check, repair, or full replacement. Roof On keeps the process straightforward
               from the first call to the final walkthrough. Call now or schedule your free estimate
               below.
             </p>

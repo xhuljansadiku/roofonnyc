@@ -265,12 +265,12 @@ export default function Home() {
               If you live in Brooklyn, you know how the weather here can put your roof to the test.
               From freezing winter snow and icy winds off the Atlantic to summer heat waves and heavy
               rainstorms that seem to come out of nowhere, your roof takes the hit first. Over time,
-              even the strongest roofs begin to show signs of wear. That&rsquo;s where Roof ON &ndash;
-              NYC Roofing &amp; Construction Experts steps in.
+              even the strongest roofs begin to show signs of wear. That&rsquo;s where Roof ON, NYC
+              Roofing &amp; Construction Experts, steps in.
             </p>
             <p className="mt-5 max-w-xl text-[16px] leading-8 text-stone-600">
-              We&rsquo;ve repaired and replaced roofs for hundreds of homeowners across Brooklyn &mdash;
-              from single shingle patches to full tear-offs. Every job starts with a real walk of the
+              We&rsquo;ve repaired and replaced roofs for hundreds of homeowners across Brooklyn, from
+              single shingle patches to full tear-offs. Every job starts with a real walk of the
               roof, not a drive-by estimate, using the same premium-grade materials whether it&rsquo;s a
               quick repair or a full replacement.
             </p>
@@ -298,7 +298,7 @@ export default function Home() {
             <p className="mt-7 max-w-2xl text-[15.5px] leading-7 text-stone-400">
               Flat roofs are a staple of Brooklyn architecture. A well-built one can last decades, while
               a poorly installed one can start leaking in a year. We&rsquo;ve repaired, restored, and
-              replaced hundreds of flat roofs across Brooklyn &mdash; from small brownstones in Park
+              replaced hundreds of flat roofs across Brooklyn, from small brownstones in Park
               Slope to large commercial buildings near Downtown.
             </p>
           </div>
@@ -336,7 +336,7 @@ export default function Home() {
                 <div className="relative min-h-[280px] overflow-hidden">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src={`${U}/Group-38394.jpg`}
+                    src="/img/Commercial%20Roofing%20Services/20260702_121107.jpg"
                     alt="Shingle roofing and solar-ready flat roof installation"
                     className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
                   />
@@ -347,7 +347,7 @@ export default function Home() {
                   </span>
                   <h3 className="display mt-3 text-3xl text-white sm:text-4xl">All Types of Roofing</h3>
                   <p className="mt-4 max-w-md text-[15px] leading-7 text-stone-400">
-                    Brownstone, rowhouse, or new-construction flat roof &mdash; we&rsquo;ve installed and
+                    Brownstone, rowhouse, or new-construction flat roof. We&rsquo;ve installed and
                     repaired all of them across Brooklyn and the boroughs, built to hold up through NYC
                     weather.
                   </p>
@@ -400,7 +400,7 @@ export default function Home() {
             </h2>
             <div aria-hidden className="mt-6 h-1 w-16 bg-brand-600" />
             <p className="mt-7 max-w-2xl text-[15.5px] leading-7 text-stone-600">
-              Based in Brooklyn, our crews cover every borough plus Long Island City &mdash; same
+              Based in Brooklyn, our crews cover every borough plus Long Island City, with the same
               licensed, insured team wherever the job is.
             </p>
           </div>
@@ -436,7 +436,7 @@ export default function Home() {
                 Not Listed?
               </h3>
               <p className="mt-3 text-[13.5px] font-semibold leading-6 text-stone-400">
-                We likely still cover your area &mdash; call to confirm.
+                We likely still cover your area. Call to confirm.
               </p>
               <span className="mt-5 inline-flex items-center gap-2 text-sm font-extrabold text-brand-500">
                 {PHONE}
@@ -482,7 +482,7 @@ export default function Home() {
               </h3>
               <p className="mt-5 max-w-3xl text-[15px] leading-7 text-stone-400">
                 When you hire Roof ON, you&rsquo;re trusting a crew that&rsquo;s worked on homes just
-                like yours for years &mdash; every member licensed, insured, and trained to do it right.
+                like yours for years, every member licensed, insured, and trained to do it right.
                 We cover surrounding areas before we start, clear debris daily, and tell you what&rsquo;s
                 happening at each phase instead of leaving you guessing.
               </p>
