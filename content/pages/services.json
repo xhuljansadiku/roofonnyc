@@ -68,11 +68,11 @@
     {
       "widget": "button",
       "text": "Call Now ",
-      "link": "tel: (929) 720-4223v"
+      "link": "tel: (929) 720-4223"
     },
     {
       "widget": "image",
-      "src": "https://roofonnyc.com/img/hero-rooftop.jpg",
+      "src": "/img/hero-rooftop.jpg",
       "alt": ""
     },
     {
