@@ -2,6 +2,7 @@
 export const SITE_URL = "https://roofonnyc.com";
 export const SITE_NAME = "Roof On";
 export const PHONE = "(929) 720-4223";
+export const EMAIL = "roofonweb@gmail.com";
 export const GTM_ID = "GTM-NN9KXN54";
 
 // GoHighLevel  formulari ekzistues i sitit të vjetër (iframe embed)
