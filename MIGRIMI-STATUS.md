@@ -77,7 +77,7 @@
 
 - [ ] Test i çdo URL-je të vjetër → përgjigjet 200 ose 301 drejt faqes së duhur
 - [ ] GTM firing + GA4 merr të dhëna (Tag Assistant / Realtime)
-- [ ] Test formulari GHL — submission mbërrin në GoHighLevel + faqja `/thank-you/`
+- [ ] Test formulari real (prod) — submission → email mbërrin te roofonweb@gmail.com + faqja `/thank-you/`
 - [ ] Validim schema me Rich Results Test (homepage + 2-3 faqe lokacionesh)
 - [ ] Performance check (Lighthouse / PageSpeed)
 - [ ] robots.txt i ri live + sitemap i ri i submit-uar në Search Console (kërkon aksesin ↑)
