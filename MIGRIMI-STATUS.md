@@ -2,7 +2,7 @@
 
 > Përditësoje këtë skedar sa herë mbyllet një pikë. Para launch-it, çdo kuti duhet të jetë ✅ ose e shënuar qëllimisht si "s'do bëhet".
 
-**Përditësuar së fundi:** 2026-08-04
+**Përditësuar së fundi:** 2026-08-15
 
 **Struktura:** të gjitha materialet burimore (backup WP, sitemap-e, CSV, schema, GTM, robots) janë te `wp-material/`. Imazhet e shkarkuara nga siti live do të futen po aty (`wp-material/wp-uploads/`) pas përfundimit të shkarkimit. Rrënja e projektit mbetet për Next.js.
 
@@ -14,9 +14,8 @@
 - [ ] **Google Search Console access** — kërkuar nga klienti me email. Duhet për: submit sitemap i ri, monitorim indeksimi pas launch-it.
 - [x] ~~Imazhet nga siti live~~ ✅ **U SHKARKUAN** (2026-07-19): 465 skedarë / 336 MB në `wp-material/wp-uploads/` (2025 + 2026). Të gjitha imazhet reale u morën; 29 referencat e munguara janë artefakte LiteSpeed/variante inekzistente (lista: `wp-material/referenca-stale-404.txt`). 788 referenca të vjetra 2017–2022 ishin mbetje demo Elementor — s'ekzistojnë në server, s'na duhen.
 - [ ] **Kodi i widget-it Trustindex** — vendimi u mor (✅ live widget), por duhet embed code i ri nga llogaria Trustindex e klientit (ose e rikrijojmë falas me Google Place ID e biznesit).
-- [ ] **⚠️ GHL Inbound Webhook — KRITIKE PARA LAUNCH-IT** — formulari tani është NATIVE (jo iframe): dërgon te `/api/lead`, që përcjell te GoHighLevel përmes webhook-ut. Duhet: në llogarinë GHL të klientit → Automation → Create Workflow → Trigger "Inbound Webhook" → kopjo URL-në → vendose si `GHL_LEAD_WEBHOOK_URL` në env të hostingut (shih `.env.example`). TEST para launch-it: submit real → kontakti shfaqet në GHL.
-- [x] **Email njoftimi (Resend) ✅ aktivizuar dhe testuar (2026-08-13, `4db3aaf`)** — `/api/lead` dërgon paralelisht edhe email direkt te `roofonweb@gmail.com` (shih `lib/site.ts` → `EMAIL`), i pavarur nga GHL (Promise.allSettled — njëri s'e bllokon tjetrin). Llogaria Resend u krijua, `RESEND_API_KEY` u vendos lokalisht (`.env.local`, s'commit-ohet), test real lokal → email mbërriti te roofonweb@gmail.com (konfirmuar nga useri). Dërgohet ende nga sandbox `onboarding@resend.dev` (domain roofonnyc.com pa verifikuar akoma te Resend, deliverability më e ulët) — pasi të verifikohet domain-i, cakto `RESEND_FROM_EMAIL` (p.sh. `Roof On NYC <leads@roofonnyc.com>`).
-- [ ] **Vendos `RESEND_API_KEY` (+ `GHL_LEAD_WEBHOOK_URL`) te env i prodhimit** — llogaria e hosting-ut (Vercel, e shtyrë qëllimisht nga useri, s'është krijuar ende) duhet krijuar dhe env vars vendosur para launch-it.
+- [x] ~~GHL Inbound Webhook~~ **HEQUR SI KËRKESË (2026-08-15, vendim i userit)** — nuk kërkohet nga siti i vjetër (aty formulari ishte iframe, i lidhur direkt te GHL, s'kalonte nga webhook fare — u kontrollua backup-i i WP-së, s'ka asnjë URL webhook të konfiguruar për t'u gjetur). Do të duhej krijuar nga e para te llogaria GHL e klientit, gjë që u vendos të mos ndiqet për tani. Leads-at shkojnë VETËM me email (Resend); nëse klienti e kërkon integrimin me GHL më vonë, kodi është gati (`GHL_LEAD_WEBHOOK_URL` te `.env`), duhet vetëm URL-ja.
+- [x] **Email njoftimi (Resend) ✅ aktivizuar dhe testuar (2026-08-13, `4db3aaf`)** — `/api/lead` dërgon email direkt te `roofonweb@gmail.com` (shih `lib/site.ts` → `EMAIL`), tashmë kanali I VETËM i leads-ave (GHL u hoq si kërkesë, shih më sipër). Llogaria Resend u krijua, `RESEND_API_KEY` u vendos edhe te Vercel (env i prodhimit) dhe u konfirmua funksionues live pas push-it te GitHub (`802968f`, 2026-08-15). Dërgohet ende nga sandbox `onboarding@resend.dev` (domain roofonnyc.com pa verifikuar akoma te Resend, deliverability më e ulët) — pasi të verifikohet domain-i, cakto `RESEND_FROM_EMAIL` (p.sh. `Roof On NYC <leads@roofonnyc.com>`).
 
 ## ✔️ VENDIME TË MARRA (2026-07-19)
 
