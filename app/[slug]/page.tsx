@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { pageMetadata, getSeo } from "@/lib/seo";
-import { allPages, allPosts, getPageBySlug, getPostBySlug } from "@/lib/content";
+import { allPages, allPosts, getPageBySlug, getPostBySlug, locationPages } from "@/lib/content";
+import { locationSchema } from "@/lib/schema";
 import PageTemplate from "@/components/PageTemplate";
 import PostTemplate from "@/components/PostTemplate";
 import { postExcerpt } from "@/components/PostCard";
 import About from "@/components/About";
+import JsonLd from "@/components/JsonLd";
 
 // Rrugët top-level: faqet e rrënjës (lokacione, about-us, thank-you, ...) + postimet e blogut.
 // blog/, services/, category/ kanë rrugë të veta statike; home shërbehet te "/".
@@ -55,5 +57,11 @@ export default async function TopLevelPage({ params }: { params: Promise<{ slug:
   const page = getPageBySlug(slug);
   if (!page || page.url.startsWith("/services/")) notFound();
   const seo = getSeo(page.url);
-  return <PageTemplate page={page} fallbackH1={seo?.breadcrumb_title || page.title} />;
+  const isLocationPage = locationPages().some((l) => l.url === page.url);
+  return (
+    <>
+      {isLocationPage && <JsonLd data={locationSchema(slug)} />}
+      <PageTemplate page={page} fallbackH1={seo?.breadcrumb_title || page.title} />
+    </>
+  );
 }
