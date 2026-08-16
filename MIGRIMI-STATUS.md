@@ -46,7 +46,7 @@
 - [x] Formulari GoHighLevel ✅ — `components/GhlForm.tsx` (iframe + form_embed.js), renderohet automatikisht kudo ku faqja e vjetër e kishte (contact-us + faqet me formular inline).
 - [x] **Schema markup ✅ (2026-08-15, `b81ec42`)** — `lib/schema.ts` + `components/JsonLd.tsx`: RoofingContractor (NAP i plotë, geo, orari 24/7, link Google Maps) te homepage me `areaServed` = 12 qytetet unike; secila nga 18 faqet e lokacioneve përsërit të njëjtin entitet (`@id` i njëjtë) me `areaServed` të ngushtuar te qyteti i vet. Verifikuar duke lexuar JSON-LD nga HTML e build-it real (jo vetëm "build kaloi"). **Gjetje anësore, PA u prekur:** 2 faqe (`jersey-city-ny`, `roof-replacement-newark-ny`) e kanë titullin/tekstin e dukshëm gabimisht "NY" (të dyja janë në NJ) — trashëguar nga siti i vjetër WP. Schema përdor shtetin gjeografikisht të saktë (NJ), i pavarur nga ai tekst i dukshëm. Duhet vendosur me userin nëse korrigjohet edhe teksti i dukshëm.
 - [ ] Formulari GoHighLevel (vendos: iframe embed vs native form + API)
-- [ ] Redirect mapping 301 (vetëm për URL që ndryshojnë, nëse ka)
+- [x] **Redirect mapping ✅ (2026-08-16, `5fdf8bf`)** — krahasuar programatikisht 52 URL-të e publikuara të WP (nga Yoast) kundrejt 58 URL-ve të reja: **përputhje 1:1 e plotë, ZERO redirects nevojiten** për migrimin. Vetëm `/home/` (slug i brendshëm i WP, s'ishte kurrë i indeksuar as në sitemap) merr redirect defensiv → `/` te `next.config.ts`, si siguri shtesë pa kosto.
 - [x] **Alt text ✅ (2026-08-16, `96c33b4`)** — 16 imazhe reale (të vetmet pa alt text në faqet që RENDEROHEN me të vërtetë — shih shënimin poshtë) u shikuan një nga një dhe iu shkrua alt text përshkrues, shtuar te `content/alt-text.json`. **Gjetje: 9 nga 10 faqet e shërbimit kanë JSON të "orfanuar"** — që nga 27 korriku renderohen bespoke nga `lib/service-content.tsx`/`ServiceTemplate`, jo më nga widget-et e migruar te `content/pages/*.json` — kështu që ~56 referenca imazhesh pa alt në ato skedarë s'kanë rëndësi (s'shfaqen kurrë në browser). Përjashtim: `roof-inspections-maintenance.json` ende renderohet real (s'është bërë bespoke), kështu që imazhet e saj u përfshinë.
 - [ ] Testimonials (sipas vendimit lart)
 - [x] robots.txt i ri ✅ — `app/robots.ts`, pa crawl-delay + sitemap.xml dinamik me të 52 URL-të (`app/sitemap.ts`)
@@ -75,7 +75,7 @@
 
 ## 🚀 PRE-LAUNCH CHECKLIST (mos u nis pa këto)
 
-- [ ] Test i çdo URL-je të vjetër → përgjigjet 200 ose 301 drejt faqes së duhur
+- [x] Test i çdo URL-je të vjetër → përgjigjet 200 ose 301 drejt faqes së duhur (verifikuar programatikisht 2026-08-16, shih redirect mapping lart)
 - [ ] GTM firing + GA4 merr të dhëna (Tag Assistant / Realtime)
 - [ ] Test formulari real (prod) — submission → email mbërrin te roofonweb@gmail.com + faqja `/thank-you/`
 - [ ] Validim schema me Rich Results Test (homepage + 2-3 faqe lokacionesh)
