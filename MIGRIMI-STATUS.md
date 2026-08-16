@@ -10,7 +10,7 @@
 
 ## ❌ ÇFARË NA MUNGON AKOMA (bllokuese ose në pritje)
 
-- [ ] **GA4 Measurement ID (G-XXXXXXX)** — kërkuar nga klienti me email; jeton brenda GTM container-it. S'na bllokon ndërtimin (GTM-ja mjafton), por duhet verifikuar PARA launch-it që GA4 po merr të dhëna.
+- [x] **GA4 Measurement ID ✅ marrë nga klienti (2026-08-16): `G-SHRT5950WX`.** GTM-i i vjetër (`GTM-NN9KXN54`, i kapur nga siti WP) doli i paaksesueshëm nga llogaria e klientit (GTM e trajtoi si krijim nga zero  me siguri i përkiste zhvilluesit/agjencisë origjinale). Vendim: **container i ri `GTM-KBFQC486`**, krijuar nën llogarinë që klienti kontrollon, `GTM_ID` te `lib/site.ts` u përditësua përkatësisht. GA4 shtohet si tag brenda këtij container-i të ri (Google Tag → ID → trigger All Pages → Publish); pritet konfirmim nga useri që e ka bërë Publish dhe e ka parë trafik në GA4 Realtime.
 - [ ] **Google Search Console access** — kërkuar nga klienti me email. Duhet për: submit sitemap i ri, monitorim indeksimi pas launch-it.
 - [x] ~~Imazhet nga siti live~~ ✅ **U SHKARKUAN** (2026-07-19): 465 skedarë / 336 MB në `wp-material/wp-uploads/` (2025 + 2026). Të gjitha imazhet reale u morën; 29 referencat e munguara janë artefakte LiteSpeed/variante inekzistente (lista: `wp-material/referenca-stale-404.txt`). 788 referenca të vjetra 2017–2022 ishin mbetje demo Elementor — s'ekzistojnë në server, s'na duhen.
 - [ ] **Kodi i widget-it Trustindex** — vendimi u mor (✅ live widget), por duhet embed code i ri nga llogaria Trustindex e klientit (ose e rikrijojmë falas me Google Place ID e biznesit).
@@ -76,7 +76,7 @@
 ## 🚀 PRE-LAUNCH CHECKLIST (mos u nis pa këto)
 
 - [x] Test i çdo URL-je të vjetër → përgjigjet 200 ose 301 drejt faqes së duhur (verifikuar programatikisht 2026-08-16, shih redirect mapping lart)
-- [ ] GTM firing + GA4 merr të dhëna (Tag Assistant / Realtime)
+- [ ] GTM firing + GA4 merr të dhëna (Tag Assistant / Realtime)  container i ri `GTM-KBFQC486`, pritet Publish + verifikim nga useri
 - [ ] Test formulari real (prod) — submission → email mbërrin te roofonweb@gmail.com + faqja `/thank-you/`
 - [ ] Validim schema me Rich Results Test (homepage + 2-3 faqe lokacionesh)
 - [ ] Performance check (Lighthouse / PageSpeed)
