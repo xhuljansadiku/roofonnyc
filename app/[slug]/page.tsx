@@ -7,6 +7,7 @@ import PageTemplate from "@/components/PageTemplate";
 import PostTemplate from "@/components/PostTemplate";
 import { postExcerpt } from "@/components/PostCard";
 import About from "@/components/About";
+import ThankYou from "@/components/ThankYou";
 import JsonLd from "@/components/JsonLd";
 
 // Rrugët top-level: faqet e rrënjës (lokacione, about-us, thank-you, ...) + postimet e blogut.
@@ -16,6 +17,7 @@ const RESERVED = new Set(["home", "blog", "services", "category"]);
 // Faqe top-level bespoke  shmangin pipeline-in gjenerik të Elementor widget-eve.
 const CUSTOM_BESPOKE: Record<string, () => React.JSX.Element> = {
   "about-us": About,
+  "thank-you": ThankYou,
 };
 
 export const dynamicParams = false;
