@@ -81,6 +81,17 @@ export default function Footer({ services, locations }: { services: NavLink[]; l
           <span>© {new Date().getFullYear()} {SITE_NAME}, NYC Roofing &amp; Waterproofing Experts</span>
           <span>Licensed &amp; Insured · Free Inspection · 25+ Yrs Warranty</span>
         </div>
+        <p className="mx-auto max-w-[1400px] px-4 pb-6 text-center text-[11px] font-extrabold uppercase tracking-[0.18em] text-stone-600 sm:px-6">
+          Designed &amp; Developed by{" "}
+          <a
+            href="https://illyrianpixel.com/"
+            target="_blank"
+            rel="noopener"
+            className="text-stone-400 transition hover:text-brand-400"
+          >
+            Illyrian Pixel
+          </a>
+        </p>
       </div>
     </footer>
   );
