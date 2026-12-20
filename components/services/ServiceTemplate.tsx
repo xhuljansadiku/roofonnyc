@@ -15,6 +15,8 @@ export type ServiceCard = { title: string; text: string; points: string[]; icon:
 export type ServiceReason = { title: string; text: string };
 export type ServiceFaq = { q: string; a: string };
 
+export type ServiceMaterials = { id: string; kicker: string; title: string; intro: string; cards: ServiceCard[] };
+
 export type ServiceConfig = {
   slug: string;
   heroImg: string;
@@ -31,6 +33,7 @@ export type ServiceConfig = {
   servicesTitle: string;
   servicesIntro: string;
   services: ServiceCard[];
+  materials?: ServiceMaterials[]; // seksione shtesë, për shërbime që mbulojnë disa sisteme
   reasonsTitle: string;
   reasons: ServiceReason[];
   faq: ServiceFaq[];
@@ -56,6 +59,30 @@ function Kicker({ text }: { text: string }) {
       </svg>
       {text}
     </p>
+  );
+}
+
+function ServiceCards({ cards }: { cards: ServiceCard[] }) {
+  return (
+    <div className="mt-14 grid gap-6 sm:grid-cols-2">
+      {cards.map((s) => (
+        <div key={s.title} className="reveal group relative border border-stone-200 bg-white p-8 transition hover:border-ink hover:bg-ink">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden className="text-brand-600 transition group-hover:text-brand-500">
+            {s.icon}
+          </svg>
+          <h3 className="display mt-5 text-xl text-stone-900 transition group-hover:text-white">{s.title}</h3>
+          <p className="mt-3 text-[14.5px] leading-7 text-stone-600 transition group-hover:text-stone-400">{s.text}</p>
+          <ul className="mt-5 flex flex-col gap-2">
+            {s.points.map((p) => (
+              <li key={p} className="flex items-center gap-2.5 text-[13px] font-bold text-stone-700 transition group-hover:text-stone-300">
+                <Check />
+                {p}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
   );
 }
 
@@ -173,27 +200,25 @@ export default function ServiceTemplate({ config, breadcrumb }: { config: Servic
             <p className="mt-7 max-w-2xl text-[15.5px] leading-7 text-stone-600">{config.servicesIntro}</p>
           </div>
 
-          <div className="mt-14 grid gap-6 sm:grid-cols-2">
-            {config.services.map((s) => (
-              <div key={s.title} className="reveal group relative border border-stone-200 bg-white p-8 transition hover:border-ink hover:bg-ink">
-                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden className="text-brand-600 transition group-hover:text-brand-500">
-                  {s.icon}
-                </svg>
-                <h3 className="display mt-5 text-xl text-stone-900 transition group-hover:text-white">{s.title}</h3>
-                <p className="mt-3 text-[14.5px] leading-7 text-stone-600 transition group-hover:text-stone-400">{s.text}</p>
-                <ul className="mt-5 flex flex-col gap-2">
-                  {s.points.map((p) => (
-                    <li key={p} className="flex items-center gap-2.5 text-[13px] font-bold text-stone-700 transition group-hover:text-stone-300">
-                      <Check />
-                      {p}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+          <ServiceCards cards={config.services} />
         </div>
       </section>
+
+      {/* ============ MATERIALS ============ */}
+      {config.materials?.map((m, i) => (
+        <section key={m.id} id={m.id} className={i % 2 === 0 ? "bg-white" : "bg-paper"}>
+          <div className="mx-auto max-w-[1400px] px-4 py-24 sm:px-6 lg:py-32">
+            <div className="reveal max-w-2xl">
+              <Kicker text={m.kicker} />
+              <h2 className="display mt-4 text-4xl text-stone-900 sm:text-5xl">{m.title}</h2>
+              <div aria-hidden className="mt-6 h-1 w-16 bg-brand-600" />
+              <p className="mt-7 max-w-2xl text-[15.5px] leading-7 text-stone-600">{m.intro}</p>
+            </div>
+
+            <ServiceCards cards={m.cards} />
+          </div>
+        </section>
+      ))}
 
       {/* ============ RECENT PROJECTS ============ */}
       {gallery.length > 0 && (

@@ -123,12 +123,12 @@
     },
     {
       "widget": "heading",
-      "text": "Porcelain Pedestal Pavers System\n",
+      "text": "Rooftop Decks & Pavers",
       "tag": "h2"
     },
     {
       "widget": "text-editor",
-      "html": "<p>Porcelain pedestal pavers are an excellent choice for creating modern, low-maintenance rooftop surfaces. We also fit systems that give a clean, fashionable, and flat finish to terraces, roof-top lounges, and external areas on domestic and commercial property. The raised style means that water can flow freely below the surface, leaving surfaces dry and slip-free. They can withstand foot traffic and changes in temperature without cracking.</p>"
+      "html": "<p>Transforming your roof into a functional outdoor retreat is easier than you think. We build strong, weatherproof rooftop decks for homeowners and property managers, finished in the surface that suits your space: warm wood or composite deck tiles, or porcelain pavers on a raised pedestal system that lets water flow freely below. From design to completion, we manage everything smoothly, creating rooftops perfect for relaxing, entertaining, or simply enjoying the city skyline.</p>"
     },
     {
       "widget": "divider",
@@ -141,54 +141,8 @@
     },
     {
       "widget": "image",
-      "src": "/img/Gutters%20&%20Metals%20Installation/20250620_153739.jpg",
-      "alt": ""
-    },
-    {
-      "widget": "heading",
-      "text": "Wood Deck Tiles System\n",
-      "tag": "h2"
-    },
-    {
-      "widget": "text-editor",
-      "html": "<p>There’s nothing quite like the warmth of real wood underfoot. Our wood deck tile systems bring natural beauty to rooftops, patios, and outdoor lounges. We use weather-protected tiles that hold up against rain, snow, and sunlight while staying comfortable year-round. Each tile is placed with precision to ensure even spacing, secure fitting, and proper drainage. The result is a cozy rooftop space that feels timeless and easy to maintain.</p>"
-    },
-    {
-      "widget": "divider",
-      "text": "Divider"
-    },
-    {
-      "widget": "button",
-      "text": "Call Now",
-      "link": "tel: (929) 720-4223"
-    },
-    {
-      "widget": "image",
-      "src": "/img/Gutters%20&%20Metals%20Installation/20250620_153739.jpg",
-      "alt": ""
-    },
-    {
-      "widget": "heading",
-      "text": "Rooftop Deck System Installation\n",
-      "tag": "h2"
-    },
-    {
-      "widget": "text-editor",
-      "html": "<p>Transforming your roof into a functional outdoor retreat is easier than you think. Our rooftop deck system installations are ideal for both homeowners and property managers who want usable, stylish rooftop spaces. We build strong, weatherproof decks that handle constant exposure while staying safe and comfortable.  From design to completion, we manage everything smoothly, creating rooftop decks perfect for relaxing, entertaining, or simply enjoying the city skyline.</p>"
-    },
-    {
-      "widget": "divider",
-      "text": "Divider"
-    },
-    {
-      "widget": "button",
-      "text": "Call Now",
-      "link": "tel: (929) 720-4223"
-    },
-    {
-      "widget": "image",
-      "src": "/img/New%20Skylight%20&%20Hatch%20Installation/20251222_110029.jpg",
-      "alt": ""
+      "src": "/img/Rooftop%20Deck%20Installation/20250406_085134.jpg",
+      "alt": "Finished porcelain paver rooftop terrace with Manhattan skyline views"
     },
     {
       "widget": "heading",
@@ -207,6 +161,11 @@
       "widget": "button",
       "text": "Call Now",
       "link": "tel: (929) 720-4223"
+    },
+    {
+      "widget": "image",
+      "src": "/img/New%20Skylight%20&%20Hatch%20Installation/20251222_110029.jpg",
+      "alt": ""
     }
   ]
 }

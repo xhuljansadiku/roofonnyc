@@ -10,11 +10,9 @@ const SERVICES = [
   "Roof Inspection & Maintenance",
   "Waterproofing Services",
   "Commercial Roofing Services",
-  "Rooftop Deck Installation",
+  "Rooftop Decks & Pavers",
   "New Skylight & Hatch Installation",
   "Gutters & Metals Installation",
-  "Porcelain Pedestal Pavers System",
-  "Deck Tiles Installation",
   "Other",
 ];
 
