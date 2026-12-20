@@ -3,6 +3,7 @@ import { PHONE } from "@/lib/site";
 import { GALLERY_IMAGES } from "@/lib/gallery";
 import GhlForm from "./GhlForm";
 import Lightbox from "./Lightbox";
+import Photo from "./Photo";
 
 // ---- ndihmës ----
 
@@ -115,8 +116,8 @@ function RenderWidget({ w, dark }: { w: Widget; dark?: boolean }) {
       const src = localizeUrl(w.src);
       if (!src) return null;
       return (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
+        <Photo
+          sizes="(max-width: 1400px) 100vw, 1400px"
           src={src}
           alt={altFor(w)}
           loading="lazy"
@@ -383,8 +384,8 @@ export default function WidgetRenderer({ widgets }: { widgets: Widget[] }) {
                   {src && (
                     <div className="relative">
                       <div aria-hidden className={`absolute -top-6 h-24 w-24 border-t-4 border-brand-600 ${imgFirst ? "-left-6 border-l-4" : "-right-6 border-r-4"}`} />
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
+                      <Photo
+                        sizes="(max-width: 1024px) 100vw, 50vw"
                         src={src}
                         alt={altFor(img)}
                         loading="lazy"

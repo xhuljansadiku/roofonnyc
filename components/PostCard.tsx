@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PostContent, localizeUrl, plainText } from "@/lib/content";
+import Photo from "./Photo";
 
 export function postExcerpt(html: string, len = 150): string {
   const plain = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
@@ -21,8 +22,8 @@ export default function PostCard({ post, featured }: { post: PostContent; featur
     >
       {img && (
         <div className={`relative overflow-hidden ${featured ? "lg:w-1/2" : ""}`}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <Photo
+            sizes="(max-width: 768px) 100vw, 50vw"
             src={img}
             alt={post.title}
             loading="lazy"

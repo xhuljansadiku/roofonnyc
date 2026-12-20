@@ -7,6 +7,7 @@ import CtaBanner from "../CtaBanner";
 import RelatedLinks from "../RelatedLinks";
 import BeforeAfterGallery from "../BeforeAfterGallery";
 import Marquee from "../Marquee";
+import Photo from "../Photo";
 
 const TEL = `tel:${PHONE.replace(/[^0-9+]/g, "")}`;
 const BADGES = ["Free Inspection", "Free Estimate", "25+ Years Warranty", "Licensed & Insured"];
@@ -97,8 +98,9 @@ export default function ServiceTemplate({ config, breadcrumb }: { config: Servic
       {/* ============ HERO  foto reale, full-bleed ============ */}
       <section className="relative overflow-hidden bg-ink text-white">
         <div className="absolute inset-0">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <Photo
+            sizes="(max-width: 768px) 150vw, 100vw"
+            fetchPriority="high"
             src={config.heroImg}
             alt={config.heroAlt}
             className="h-full w-full object-cover"
@@ -163,8 +165,9 @@ export default function ServiceTemplate({ config, breadcrumb }: { config: Servic
         <div className="mx-auto grid max-w-[1400px] items-center gap-14 px-4 py-24 sm:px-6 lg:grid-cols-2 lg:py-32">
           <div className="reveal relative order-2 lg:order-1">
             <div aria-hidden className="absolute -left-5 -top-5 h-20 w-20 border-l-4 border-t-4 border-brand-600" />
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <Photo
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              loading="lazy"
               src={config.aboutImg}
               alt={config.aboutAlt}
               className="relative w-full object-cover [clip-path:polygon(0_0,calc(100%-32px)_0,100%_32px,100%_100%,0_100%)]"

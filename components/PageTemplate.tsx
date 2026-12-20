@@ -8,6 +8,7 @@ import CtaBanner from "./CtaBanner";
 import Marquee from "./Marquee";
 import RelatedLinks from "./RelatedLinks";
 import BeforeAfterGallery from "./BeforeAfterGallery";
+import { fixedPhotoSrc } from "./Photo";
 
 const TEL = `tel:${PHONE.replace(/[^0-9+]/g, "")}`;
 
@@ -195,7 +196,7 @@ export default function PageTemplate({
                 <div aria-hidden className="absolute -left-4 -top-4 h-16 w-16 border-l-4 border-t-4 border-brand-600" />
                 <div aria-hidden className="absolute -bottom-4 -right-4 h-16 w-16 border-b-4 border-r-4 border-white/20" />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={img} alt={title} className="relative mx-auto max-h-[400px] w-auto object-contain" />
+                <img src={fixedPhotoSrc(img)} alt={title} className="relative mx-auto max-h-[400px] w-auto object-contain" />
               </div>
             )}
           </div>

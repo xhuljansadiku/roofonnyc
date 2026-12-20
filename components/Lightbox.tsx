@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import Photo, { fixedPhotoSrc } from "./Photo";
 
 type Img = { src: string; alt: string };
 
@@ -54,8 +55,8 @@ export default function Lightbox({
             aria-label={`Open image: ${img.alt}`}
             className={`group relative overflow-hidden text-left ${itemClassNames?.[i] || ""}`}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <Photo
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               src={img.src}
               alt={img.alt}
               loading="lazy"
@@ -127,7 +128,7 @@ export default function Lightbox({
 
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={images[openIndex].src}
+            src={fixedPhotoSrc(images[openIndex].src)}
             alt={images[openIndex].alt}
             className="max-h-[85vh] max-w-[92vw] object-contain"
             onClick={(e) => e.stopPropagation()}

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { PostContent, localizeHtml, localizeUrl, plainText } from "@/lib/content";
 import { readingMinutes } from "./PostCard";
 import CtaBanner from "./CtaBanner";
+import Photo from "./Photo";
 
 export default function PostTemplate({ post }: { post: PostContent }) {
   const img = localizeUrl(post.featured_image);
@@ -47,8 +48,8 @@ export default function PostTemplate({ post }: { post: PostContent }) {
         <div className="mx-auto max-w-5xl px-4 sm:px-6">
           {img && (
             <div className="relative z-10 -mt-10">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <Photo
+                sizes="(max-width: 1024px) 100vw, 1024px"
                 src={img}
                 alt={post.title}
                 className="w-full object-cover [clip-path:polygon(0_0,calc(100%-32px)_0,100%_32px,100%_100%,0_100%)]"

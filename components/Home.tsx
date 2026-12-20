@@ -8,6 +8,7 @@ import GhlForm from "./GhlForm";
 import Counter from "./Counter";
 import Lightbox from "./Lightbox";
 import BeforeAfterGallery from "./BeforeAfterGallery";
+import Photo from "./Photo";
 
 const TEL = `tel:${PHONE.replace(/[^0-9+]/g, "")}`;
 const U = "/wp-content/uploads/2025/10";
@@ -170,8 +171,9 @@ export default function Home() {
       {/* ============ HERO ============ */}
       <section className="relative overflow-hidden bg-ink text-white">
         <div className="absolute inset-0">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <Photo
+            sizes="(max-width: 768px) 150vw, 100vw"
+            fetchPriority="high"
             src="/img/hero-brooklyn.jpg"
             alt="Brooklyn Bridge and the Manhattan skyline, New York City"
             className="h-full w-full object-cover"
@@ -248,8 +250,9 @@ export default function Home() {
         <div className="mx-auto grid max-w-[1400px] items-center gap-14 px-4 py-24 sm:px-6 lg:grid-cols-2 lg:py-32">
           <div className="reveal relative order-2 lg:order-1">
             <div aria-hidden className="absolute -left-5 -top-5 h-20 w-20 border-l-4 border-t-4 border-brand-600" />
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            <Photo
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              loading="lazy"
               src={`${U}/Rectangle-430.webp`}
               alt="Brooklyn home with a newly replaced roof"
               className="relative w-full object-cover [clip-path:polygon(0_0,calc(100%-32px)_0,100%_32px,100%_100%,0_100%)]"
@@ -334,8 +337,9 @@ export default function Home() {
             >
               <div className="grid lg:grid-cols-[1.1fr_1fr]">
                 <div className="relative min-h-[280px] overflow-hidden">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <Photo
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    loading="lazy"
                     src="/img/Commercial%20Roofing%20Services/20260702_121107.jpg"
                     alt="Shingle roofing and solar-ready flat roof installation"
                     className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
@@ -366,8 +370,8 @@ export default function Home() {
                 className="reveal group relative flex flex-col overflow-hidden bg-white transition hover:-translate-y-1"
               >
                 <div className="relative h-56 overflow-hidden">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <Photo
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     src={s.img}
                     alt={s.title}
                     loading="lazy"
