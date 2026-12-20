@@ -4,6 +4,8 @@ export const SITE_NAME = "Roof On";
 export const PHONE = "(929) 720-4223";
 export const EMAIL = "roofonweb@gmail.com";
 export const GTM_ID = "GTM-KBFQC486";
+// GA4 ngarkohet direkt nga app/layout.tsx. MOS e shto edhe si tag te GTM: vizitat do të numëroheshin dy herë.
+export const GA_ID = "G-SHRT5950WX";
 
 // GoHighLevel  formulari ekzistues i sitit të vjetër (iframe embed)
 export const GHL_FORM_ID = "tPiWvLZuucyZkRf6jX9M";

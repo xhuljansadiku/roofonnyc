@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Manrope, Anton } from "next/font/google";
-import { GTM_ID, SITE_NAME, SITE_URL } from "@/lib/site";
+import { GA_ID, GTM_ID, SITE_NAME, SITE_URL } from "@/lib/site";
 import { servicePages, locationPages, plainText } from "@/lib/content";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -37,6 +37,19 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${manrope.variable} ${anton.variable} h-full antialiased`}>
       <head>
+        {/* Google tag (GA4), kodi zyrtar nga "Install manually". Vetëm në prodhim, që puna lokale të mos numërohet si vizitë. */}
+        {process.env.NODE_ENV === "production" && (
+          <>
+            <script async src={`https://www.googletagmanager.com/gtm.js?id=${GA_ID}`} />
+            <script
+              dangerouslySetInnerHTML={{
+                __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+              }}
+            />
+          </>
+        )}
         {/* Google Tag Manager  container-i ekzistues i sitit të vjetër */}
         <Script id="gtm" strategy="afterInteractive">
           {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
