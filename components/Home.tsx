@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { PHONE } from "@/lib/site";
+import { PHONE, GOOGLE_MAPS_URL } from "@/lib/site";
 import { GALLERY_IMAGES } from "@/lib/gallery";
 import { BEFORE_AFTER_IMAGES, BEFORE_AFTER_CURATED_COUNT } from "@/lib/before-after";
 import { REGIONS } from "@/lib/areas";
@@ -9,6 +9,7 @@ import Counter from "./Counter";
 import Lightbox from "./Lightbox";
 import BeforeAfterGallery from "./BeforeAfterGallery";
 import Photo from "./Photo";
+import GoogleReviews from "./GoogleReviews";
 
 const TEL = `tel:${PHONE.replace(/[^0-9+]/g, "")}`;
 const U = "/wp-content/uploads/2025/10";
@@ -500,7 +501,7 @@ export default function Home() {
                 <span aria-hidden>→</span>
               </a>
               <a
-                href="https://www.google.com/maps?cid=18255031662204915150"
+                href={GOOGLE_MAPS_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center gap-2 text-sm font-bold text-stone-400 transition hover:text-white"
@@ -515,6 +516,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ============ GOOGLE REVIEWS (shfaqet vetëm kur Places API është konfiguruar) ============ */}
+      <GoogleReviews />
 
       {/* ============ GALLERY ============ */}
       <section className="bg-white">

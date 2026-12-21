@@ -1,4 +1,4 @@
-import { SITE_URL, SITE_NAME, PHONE, EMAIL } from "./site";
+import { SITE_URL, SITE_NAME, PHONE, EMAIL, GOOGLE_MAPS_URL } from "./site";
 
 // Adresa + koordinatat reale të HQ (Brooklyn)  nxjerrë nga content/pages/contact-us.json
 // (icon-box "Find Us") dhe embed-i i Google Maps po aty.
@@ -10,7 +10,6 @@ const ADDRESS = {
   addressCountry: "US",
 };
 const GEO = { latitude: 40.622957, longitude: -74.024402 };
-const GOOGLE_MAPS_URL = "https://www.google.com/maps?cid=18255031662204915150";
 const TEL_E164 = `+1${PHONE.replace(/\D/g, "")}`;
 
 // Qyteti/shteti për secilën nga 18 faqet e lokacioneve (content/pages/*-ny.json).

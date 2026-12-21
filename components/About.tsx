@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { PHONE } from "@/lib/site";
+import { PHONE, GOOGLE_MAPS_URL } from "@/lib/site";
 import GhlForm from "./GhlForm";
 import CtaBanner from "./CtaBanner";
 import Marquee from "./Marquee";
@@ -231,7 +231,7 @@ export default function About() {
                 <span aria-hidden>→</span>
               </a>
               <a
-                href="https://www.google.com/maps?cid=18255031662204915150"
+                href={GOOGLE_MAPS_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center gap-2 text-sm font-bold text-stone-400 transition hover:text-white"
