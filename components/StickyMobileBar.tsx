@@ -6,6 +6,7 @@ const TEL = `tel:${PHONE.replace(/[^0-9+]/g, "")}`;
 export default function StickyMobileBar() {
   return (
     <div
+      data-track-location="sticky_bar"
       className="fixed inset-x-0 bottom-0 z-50 flex sm:hidden"
       style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
     >

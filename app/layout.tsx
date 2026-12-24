@@ -7,6 +7,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StickyMobileBar from "@/components/StickyMobileBar";
 import BackToTop from "@/components/BackToTop";
+import PhoneClickTracker from "@/components/PhoneClickTracker";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -75,6 +76,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <Footer services={services} locations={locations} />
         <StickyMobileBar />
         <BackToTop />
+        <PhoneClickTracker />
       </body>
     </html>
   );

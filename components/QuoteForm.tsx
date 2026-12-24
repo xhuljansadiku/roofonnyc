@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { PHONE } from "@/lib/site";
+import { trackEvent } from "@/lib/analytics";
 
 const SERVICES = [
   "Flat Roof Installation & Repair",
@@ -24,6 +25,8 @@ export default function QuoteForm() {
   const router = useRouter();
   const [status, setStatus] = useState<"idle" | "sending" | "error" | "unconfigured">("idle");
   const [propertyType, setPropertyType] = useState<string>("");
+  // Bllokon dërgimin e dyfishtë (dy klikime të shpejta): një kërkesë, një email, një event generate_lead.
+  const submitting = useRef(false);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -41,6 +44,8 @@ export default function QuoteForm() {
       source: "roofonnyc.com quote form",
     };
     if (!payload.full_name || !payload.email || !payload.phone) return;
+    if (submitting.current) return;
+    submitting.current = true;
 
     setStatus("sending");
     try {
@@ -50,11 +55,15 @@ export default function QuoteForm() {
         body: JSON.stringify(payload),
       });
       if (res.ok) {
+        // Konvertimi numërohet vetëm këtu (jo nga faqja /thank-you/), pa të dhëna personale.
+        trackEvent("generate_lead", { form_name: "quote_form", service: payload.service || undefined });
         router.push("/thank-you/");
         return;
       }
+      submitting.current = false;
       setStatus(res.status === 503 ? "unconfigured" : "error");
     } catch {
+      submitting.current = false;
       setStatus("error");
     }
   }

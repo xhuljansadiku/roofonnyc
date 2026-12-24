@@ -43,6 +43,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       ...(seo?.description ? {} : { description: postExcerpt(post.html, 155) }),
     });
   }
+  // Faqja pas formularit: s'duhet në Google (vizitat nga kërkimi do të dukeshin si kërkesa).
+  if (slug === "thank-you") return pageMetadata("/thank-you/", { robots: { index: false, follow: true } });
   return pageMetadata(`/${slug}/`);
 }
 
