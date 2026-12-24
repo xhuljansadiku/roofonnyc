@@ -10,6 +10,10 @@ export const GOOGLE_MAPS_URL = "https://www.google.com/maps?cid=1341652865863770
 export const GOOGLE_RATING = "5.0";
 export const GOOGLE_REVIEW_COUNT = 18;
 export const GA_ID = "G-SHRT5950WX";
+// Google Ads: vetëm "Calls from website" (Google forwarding number për vizitorët nga reklamat).
+// Forma NUK ka konvertim direkt këtu: generate_lead importohet nga GA4, përndryshe numërohet dy herë.
+export const ADS_ID = "AW-17187654369";
+export const ADS_CALL_LABEL = "VCzRCOvpmvwbEOGV24NA";
 
 // GoHighLevel  formulari ekzistues i sitit të vjetër (iframe embed)
 export const GHL_FORM_ID = "tPiWvLZuucyZkRf6jX9M";

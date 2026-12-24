@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Manrope, Anton } from "next/font/google";
-import { GA_ID, GTM_ID, SITE_NAME, SITE_URL } from "@/lib/site";
+import { ADS_CALL_LABEL, ADS_ID, GA_ID, GTM_ID, PHONE, SITE_NAME, SITE_URL } from "@/lib/site";
 import { servicePages, locationPages, plainText } from "@/lib/content";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StickyMobileBar from "@/components/StickyMobileBar";
 import BackToTop from "@/components/BackToTop";
 import PhoneClickTracker from "@/components/PhoneClickTracker";
+import CallNumberSwap from "@/components/CallNumberSwap";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -46,7 +47,15 @@ export default function RootLayout({
               dangerouslySetInnerHTML={{
                 __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());`,
+gtag('js', new Date());
+gtag('config', '${ADS_ID}');
+gtag('config', '${ADS_ID}/${ADS_CALL_LABEL}', {
+  phone_conversion_number: '${PHONE}',
+  phone_conversion_callback: function (formatted, mobile) {
+    window.__callNumber = { formatted: formatted, mobile: mobile };
+    window.dispatchEvent(new Event('callnumber'));
+  }
+});`,
               }}
             />
           </>
@@ -77,6 +86,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <StickyMobileBar />
         <BackToTop />
         <PhoneClickTracker />
+        <CallNumberSwap />
       </body>
     </html>
   );
